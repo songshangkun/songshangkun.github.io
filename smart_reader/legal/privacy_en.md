@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated:** 2026-11-13 · **Effective:** 2026-11-12
+**Last updated:** 2026-11-18 · **Effective:** 2026-11-12
 
 ## 1. Who we are
 
@@ -18,7 +18,7 @@ For any privacy question, request or complaint, contact us at **13808875@qq.com*
 - We **do not sell** your personal information and **do not** use it for behavioural advertising.
 - This version of the App **contains no advertising SDK and no analytics SDK**. **Pro** is a one-time unlock purchased through the **App Store**; **Apple** processes the payment and we never see your payment details.
 - **Web search** is optional and off by default. When you switch it on, only the question you typed — never your documents — is sent to a public search engine, and the results are always labelled **external source (unverified)**.
-- The App requests the **microphone permission**, used solely for optional voice input and note recordings that are transcribed **on your device** by the streaming speech-recognition model, and the **camera permission**, used only when you choose "Scan & Send" to read the QR code shown by another RomeoAI device. Audio and camera frames are never uploaded. Photo-library and location permissions are not requested. Documents and images are imported through the system file picker, and OCR runs **entirely on your device**.
+- The App requests the **microphone permission**, used solely for optional voice input and note recordings that are transcribed **on your device** by the streaming speech-recognition model, and the **camera permission**, used only when you choose "Scan & Send" to read the QR code shown by another RomeoAI device. Audio and camera frames are never uploaded. The local-network permission is used only to reach an LLM endpoint you configured on your local network, and to transfer files directly to another RomeoAI device on the same network when you use "Scan & Send"; data goes only to the address or device you choose and is never uploaded to us. Photo-library and location permissions are not requested. Documents and images are imported through the system file picker, From Link or Scan & Send; OCR runs **entirely on your device**.
 - AI features run either on an **LLM endpoint you configure yourself** or with an **on-device model you download to your device** — see section 4.
 
 ## 3. Information we handle
@@ -42,7 +42,8 @@ We hold no server-side copy of the above and cannot restore it for you. Please k
 
 ### 3.2 Information handled only when you use a specific feature
 
-- **Files / Documents (optional).** When you import a document or an image, the App reads only the files you pick in the system file picker. Nothing is uploaded to a server we operate.
+- **Files / Documents (optional).** When you import a document or an image, the App reads only the files you choose (system file picker, From Link or Scan & Send). Nothing is uploaded to a server we operate.
+- **Local-network transfer (optional).** When you choose "Scan & Send", the App transfers files directly to or from another RomeoAI device on the same local network; files do not pass through our servers. You can decline the local-network permission and use the file picker or other import methods instead.
 - **On-device text recognition (OCR).** Images and scanned PDF pages are recognised locally by the on-device ML Kit text-recognition component. Images never leave your device.
 - **On-device speech synthesis (TTS).** Documents are read aloud by speech models you download and run locally. Text is not sent anywhere.
 - **Voice input and note recordings (optional).** When you dictate text or attach a recording to a note, the App uses the microphone and a streaming speech-recognition model that runs **entirely on your device**. Audio is converted to text locally and is not uploaded. You may decline the microphone permission; reading, AI and other features keep working.
@@ -54,8 +55,8 @@ Only in these cases:
 
 1. **AI processing (optional).** When you use AI explanations, summaries, follow-up questions or quick actions, the text you selected or the relevant excerpt is sent to the **LLM endpoint you configured yourself** in Settings → AI Service. The recipient is the provider you choose; we do not operate it, cannot read the address or key you configure, and keep no copy of what you submit. Please review that provider's privacy policy.
 2. **Remote configuration and document delivery.** The App fetches configuration files, legal documents and the optional app-recommendation list from the developer's GitHub Pages, and downloads speech, speech-recognition, embedding and on-device language models from the model repository (Hugging Face / hf-mirror). These requests carry no document content, reading history, audio or personal identifiers.
-3. **Network requests you trigger.** Opening an image or link inside a document does not upload anything by itself; the App does not include browsing, tracking or advertising components.
-4. **Web search (optional).** When you switch on web search in a Q&A screen, the question you typed (truncated to 200 characters) is sent to a public search engine — Bing for mainland China, DuckDuckGo or Bing elsewhere — to fetch results. Only result titles and short snippets are parsed; result pages themselves are not downloaded or stored. Your documents, excerpts, reading history and annotations are never included in that request. Queries are not written to any database we control; repeating the same question within 15 minutes may reuse a local in-memory cache. Web results are marked **external source (unverified)** — always check the original page.
+3. **Network requests you trigger.** Opening an image or link inside a document does not upload anything by itself; the App does not include browsing, tracking or advertising components. When you use "From Link", the App requests the file directly from the URL you enter; that request is handled by the destination site under its own policy, and nothing else is uploaded.
+4. **Web search (optional).** When you switch on web search in a Q&A screen, the question you typed (truncated to 200 characters) is sent to a public search engine — Google first, falling back to DuckDuckGo or Bing when Google is unreachable — to fetch results. Only result titles and short snippets are parsed; result pages themselves are not downloaded or stored. Your documents, excerpts, reading history and annotations are never included in that request. Queries are not written to any database we control; repeating the same question within 15 minutes may reuse a local in-memory cache. Web results are marked **external source (unverified)** — always check the original page.
 
 ## 4. AI features, in plain words
 
@@ -79,7 +80,7 @@ We do not use your documents or reading history to train models, to profile you,
 | The LLM provider you configure yourself | The text you submit for explanation, summary or Q&A | AI processing you requested |
 | GitHub Pages / GitHub (developer) | Configuration, legal-document and app-recommendation requests (no document content) | Remote configuration, document delivery and app promotion |
 | Hugging Face / hf-mirror | Speech, speech-recognition, embedding and on-device LLM model downloads (no document content) | On-device model delivery |
-| The search engine you reach through web search (Bing / DuckDuckGo) | The question you submitted, only while web search is switched on | Retrieving external results you asked for |
+| The search engine you reach through web search (Google / Bing / DuckDuckGo) | The question you submitted, only while web search is switched on | Retrieving external results you asked for |
 | Apple (App Store) | Purchase and receipt data for the one-time Pro unlock | Processing your payment |
 
 Each recipient is governed by its own privacy policy. We do not sell or rent personal information to anyone.
@@ -106,7 +107,7 @@ Because your data is local, the fastest way to exercise access, correction, port
 
 ## 11. Changes to this policy
 
-We may update this policy. When we do, we change the date above and, for material changes, notify you in the App. Continuing to use the App after an update means you accept the revised policy.
+We may update this policy. When we do, we change the date above and, for material changes, highlight them on this page. Continuing to use the App after an update means you accept the revised policy.
 
 ## 12. Contact
 

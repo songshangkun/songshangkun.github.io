@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité
 
-**Dernière mise à jour :** 2026-11-13 · **Entrée en vigueur :** 2026-11-12
+**Dernière mise à jour :** 2026-11-18 · **Entrée en vigueur :** 2026-11-12
 
 ## 1. Qui nous sommes
 
@@ -18,7 +18,7 @@ Pour toute question, demande ou réclamation relative à la confidentialité, co
 - Nous **ne vendons pas** vos données personnelles et **ne** les utilisons **pas** pour de la publicité comportementale.
 - Cette version de l'Application **ne contient ni SDK publicitaire ni SDK d'analyse**. Pro est un déverrouillage à paiement unique acheté via l'App Store ; Apple traite le paiement et nous ne voyons jamais vos données de paiement.
 - La **recherche web** est facultative et désactivée par défaut. Lorsque vous l'activez, seule la question que vous avez saisie — jamais vos documents — est envoyée à un moteur de recherche public, et les résultats sont toujours signalés comme **source externe (non vérifiée)**.
-- L'Application demande **l'autorisation du microphone**, utilisée uniquement pour la saisie vocale facultative et les enregistrements de notes, transcrits **sur votre appareil** par le modèle de reconnaissance vocale en streaming, ainsi que **l'autorisation de l'appareil photo**, utilisée uniquement lorsque vous choisissez « Scanner et envoyer » pour lire le code QR affiché par un autre appareil RomeoAI. L'audio et les images de la caméra ne sont jamais téléversés. Aucune autorisation pour la photothèque ou la localisation n'est demandée. Les documents et images sont importés uniquement via le sélecteur de fichiers du système, et l'OCR s'exécute **entièrement sur votre appareil**.
+- L'Application demande **l'autorisation du microphone**, utilisée uniquement pour la saisie vocale facultative et les enregistrements de notes, transcrits **sur votre appareil** par le modèle de reconnaissance vocale en streaming, ainsi que **l'autorisation de l'appareil photo**, utilisée uniquement lorsque vous choisissez « Scanner et envoyer » pour lire le code QR affiché par un autre appareil RomeoAI. L'audio et les images de la caméra ne sont jamais téléversés. L'autorisation de réseau local sert uniquement à joindre un point de terminaison LLM que vous avez configuré sur votre réseau local et, avec « Scanner et envoyer », à transférer des fichiers directement vers un autre appareil RomeoAI du même réseau ; les données ne vont qu'à l'adresse ou à l'appareil que vous choisissez et ne nous sont jamais téléversées. Aucune autorisation pour la photothèque ou la localisation n'est demandée. Les documents et images sont importés via le sélecteur de fichiers du système, « Depuis un lien » ou « Scanner et envoyer », et l'OCR s'exécute **entièrement sur votre appareil**.
 - Les fonctions d'IA s'exécutent sur un **point de terminaison LLM que vous configurez vous-même** ou avec un **modèle local que vous téléchargez sur votre appareil** — voir la section 4.
 
 ## 3. Informations que nous traitons
@@ -42,7 +42,8 @@ Nous ne conservons aucune copie de ce qui précède sur un serveur et ne pouvons
 
 ### 3.2 Informations traitées uniquement lors de l'utilisation d'une fonction
 
-- **Fichiers / Documents (facultatif).** Lors de l'importation d'un document ou d'une image, l'Application ne lit que les fichiers que vous choisissez dans le sélecteur du système. Rien n'est téléversé vers un serveur que nous exploitons.
+- **Fichiers / Documents (facultatif).** Lors de l'importation d'un document ou d'une image, l'Application ne lit que les fichiers que vous choisissez via le sélecteur du système, « Depuis un lien » ou « Scanner et envoyer ». Rien n'est téléversé vers un serveur que nous exploitons.
+- **Transfert sur le réseau local (facultatif).** Lorsque vous choisissez « Scanner et envoyer », l'Application transfère des fichiers directement vers ou depuis un autre appareil RomeoAI du même réseau local ; les fichiers ne passent pas par nos serveurs. Vous pouvez refuser l'autorisation de réseau local et utiliser le sélecteur de fichiers ou un autre moyen d'importation.
 - **Reconnaissance de texte sur l'appareil (OCR).** Les images et les pages PDF numérisées sont reconnues localement par le composant de reconnaissance de texte ML Kit de l'appareil. Les images ne quittent jamais votre appareil.
 - **Synthèse vocale sur l'appareil (TTS).** Les documents sont lus par des modèles vocaux que vous téléchargez et exécutez localement. Le texte n'est envoyé nulle part.
 - **Saisie vocale et enregistrements de notes (facultatif).** Lorsque vous dictez du texte ou joignez un enregistrement à une note, l'Application utilise le microphone et un modèle de reconnaissance vocale en streaming qui s'exécute **entièrement sur votre appareil**. L'audio est converti en texte localement et n'est pas téléversé. Vous pouvez refuser l'autorisation du microphone ; la lecture, l'IA et les autres fonctions continuent de fonctionner.
@@ -54,8 +55,8 @@ Uniquement dans les cas suivants :
 
 1. **Traitement par IA (facultatif).** Lorsque vous utilisez les explications, résumés, questions complémentaires ou actions rapides par IA, le texte sélectionné ou l'extrait pertinent est envoyé au **point de terminaison LLM que vous avez configuré** dans Réglages → Service d'IA. Le destinataire est le fournisseur que vous choisissez ; nous ne l'exploitons pas, nous ne pouvons pas lire l'adresse ni la clé que vous configurez et nous ne conservons aucune copie de ce que vous soumettez. Veuillez consulter la politique de confidentialité de ce fournisseur.
 2. **Configuration à distance et fourniture de documents.** L'Application récupère des fichiers de configuration, des textes juridiques et la liste facultative d'applications recommandées depuis les GitHub Pages du développeur, et télécharge des modèles vocaux, de reconnaissance vocale, d'embeddings et de langage locaux depuis le dépôt de modèles (Hugging Face / hf-mirror). Ces requêtes ne contiennent ni le contenu de vos documents, ni votre historique de lecture, ni d'audio, ni d'identifiant personnel.
-3. **Accès réseau que vous déclenchez.** L'ouverture d'une image ou d'un lien dans un document ne téléverse rien en soi ; l'Application n'intègre aucun composant de navigation, de suivi ou de publicité.
-4. **Recherche web (facultative).** Lorsque vous activez la recherche web dans un écran de questions-réponses, la question que vous avez saisie (tronquée à 200 caractères) est envoyée à un moteur de recherche public — Bing pour la Chine continentale, DuckDuckGo ou Bing ailleurs — pour récupérer des résultats. Seuls les titres et les courts extraits des résultats sont analysés ; les pages de résultats elles-mêmes ne sont ni téléchargées ni stockées. Vos documents, extraits, historique de lecture et annotations ne sont jamais inclus dans cette requête. Les requêtes ne sont écrites dans aucune base de données que nous contrôlons ; poser la même question dans les 15 minutes peut réutiliser un cache local en mémoire. Les résultats web sont marqués **source externe (non vérifiée)** — vérifiez toujours la page d'origine.
+3. **Accès réseau que vous déclenchez.** L'ouverture d'une image ou d'un lien dans un document ne téléverse rien en soi ; l'Application n'intègre aucun composant de navigation, de suivi ou de publicité. Lorsque vous utilisez « Depuis un lien », l'Application demande le fichier directement à l'URL que vous saisissez ; cette requête est traitée par le site de destination selon sa propre politique, et rien d'autre n'est téléversé.
+4. **Recherche web (facultative).** Lorsque vous activez la recherche web dans un écran de questions-réponses, la question que vous avez saisie (tronquée à 200 caractères) est envoyée à un moteur de recherche public — Google en priorité, puis DuckDuckGo ou Bing si Google est inaccessible — pour récupérer des résultats. Seuls les titres et les courts extraits des résultats sont analysés ; les pages de résultats elles-mêmes ne sont ni téléchargées ni stockées. Vos documents, extraits, historique de lecture et annotations ne sont jamais inclus dans cette requête. Les requêtes ne sont écrites dans aucune base de données que nous contrôlons ; poser la même question dans les 15 minutes peut réutiliser un cache local en mémoire. Les résultats web sont marqués **source externe (non vérifiée)** — vérifiez toujours la page d'origine.
 
 ## 4. Les fonctions d'IA, en clair
 
@@ -79,7 +80,7 @@ Nous n'utilisons ni vos documents ni votre historique de lecture pour entraîner
 | Le fournisseur LLM que vous configurez | Le texte que vous soumettez pour une explication, un résumé ou des questions-réponses | Le traitement par IA que vous demandez |
 | GitHub Pages / GitHub (développeur) | Requêtes de configuration, de textes juridiques et d'applications recommandées (sans contenu de document) | Configuration à distance, fourniture de documents et promotion d'applications |
 | Hugging Face / hf-mirror | Requêtes de téléchargement de modèles vocaux, de reconnaissance vocale, d'embeddings et de LLM locaux (sans contenu de document) | Fourniture de modèles pour l'appareil |
-| Le moteur de recherche que vous atteignez via la recherche web (Bing / DuckDuckGo) | La question que vous avez soumise, uniquement lorsque la recherche web est activée | Récupérer les résultats externes que vous avez demandés |
+| Le moteur de recherche que vous atteignez via la recherche web (Google / Bing / DuckDuckGo) | La question que vous avez soumise, uniquement lorsque la recherche web est activée | Récupérer les résultats externes que vous avez demandés |
 | Apple (App Store) | Données d'achat et de reçu pour le déverrouillage Pro à paiement unique | Traiter votre paiement |
 
 Chaque destinataire est soumis à sa propre politique de confidentialité. Nous ne vendons ni ne louons de données personnelles à quiconque.
@@ -106,7 +107,7 @@ Vos données étant locales, le moyen le plus rapide d'exercer l'accès, la rect
 
 ## 11. Modifications de cette politique
 
-Nous pouvons mettre à jour cette politique. Le cas échéant, nous modifions la date ci-dessus et, en cas de changement substantiel, vous en informons dans l'Application. Continuer à utiliser l'Application après une mise à jour signifie que vous acceptez la politique révisée.
+Nous pouvons mettre à jour cette politique. Le cas échéant, nous modifions la date ci-dessus et, en cas de changement substantiel, le signalons sur cette page. Continuer à utiliser l'Application après une mise à jour signifie que vous acceptez la politique révisée.
 
 ## 12. Contact
 

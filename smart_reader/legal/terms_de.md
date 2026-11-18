@@ -4,7 +4,7 @@ title: Nutzungsbedingungen
 
 # Nutzungsbedingungen
 
-**Zuletzt aktualisiert:** 2026-11-12 · **Inkrafttreten:** 2026-11-12
+**Zuletzt aktualisiert:** 2026-11-18 · **Inkrafttreten:** 2026-11-12
 
 ## 1. Vereinbarung
 
@@ -14,7 +14,7 @@ Fragen: **13808875@qq.com**
 
 ## 2. Was die App ist
 
-RomeoAI ist eine **lokal arbeitende** Lese- und Lern-App. Sie hilft Ihnen, Dokumente (PDF, EPUB, Office, Text und Bilder) zu importieren, neu umzubrechen und zu lesen, Ihre Bibliothek zu durchsuchen, Inhalte zu kommentieren und zusammenzufassen sowie Dokumente mit auf dem Gerät laufender Sprachsynthese vorlesen zu lassen. Sie unterstützt zudem optionale Spracheingabe und Notizaufnahmen, semantische Suche (RAG), Dokument-Chat, Volltext-Zusammenfassungen und KI-Schnellaktionen. KI-Funktionen können auf einem von Ihnen konfigurierten LLM-Endpunkt oder auf einem kleinen, auf Ihr Gerät heruntergeladenen Modell laufen.
+RomeoAI ist eine **lokal arbeitende** Lese- und Lern-App. Sie hilft Ihnen, Dokumente (PDF, EPUB, Office, Text und Bilder) zu importieren, neu umzubrechen und zu lesen, Ihre Bibliothek zu durchsuchen, Inhalte zu kommentieren und zusammenzufassen sowie Dokumente mit auf dem Gerät laufender Sprachsynthese vorlesen zu lassen. Sie unterstützt zudem optionale Spracheingabe und Notizaufnahmen, semantische Suche (RAG), Dokument-Chat, Volltext-Zusammenfassungen, KI-Schnellaktionen und eine optionale Websuche. KI-Funktionen können auf einem von Ihnen konfigurierten LLM-Endpunkt oder auf einem kleinen, auf Ihr Gerät heruntergeladenen Modell laufen.
 
 Ihre Lesebibliothek, importierten Dateien, Notizen, Zusammenfassungen und Einstellungen werden auf Ihrem Gerät gespeichert. Wir betreiben kein Benutzerkonto-System und halten keine serverseitige Kopie Ihrer Lesedaten.
 
@@ -36,19 +36,20 @@ Die App kann Passagen erklären, übersetzen, zusammenfassen und Fragen beantwor
 
 - KI-Ergebnisse sind **Vorschläge**. Sie bleiben dafür verantwortlich, wie Sie sie verwenden, und sollten Wichtiges anhand des Quelldokuments oder einer anderen Quelle prüfen.
 - KI-Ergebnisse sind **keine** professionelle, rechtliche, medizinische oder sonstige fachliche Beratung.
-- RomeoAI bietet zwei Arten der Verarbeitung:
+- RomeoAI bietet folgende Verarbeitungsarten:
   - **Verarbeitung auf dem Gerät:** Textextraktion, OCR, Volltextindexierung und Sprachsynthese laufen lokal mit Komponenten und Modellen auf Ihrem Gerät. **Ihre Dokumente und Bilder verlassen für diese Vorgänge Ihr Gerät nicht.**
   - **Vom Nutzer konfigurierter LLM-Endpunkt (BYOK):** Erklärungen, Zusammenfassungen, Übersetzungen und Fragen & Antworten entstehen durch Senden des ausgewählten Textes an die **LLM-Adresse und den Schlüssel, die Sie selbst** unter Einstellungen → KI-Dienst **eingeben**. Der Anbieter wird von Ihnen gewählt; wir betreiben ihn nicht, können die konfigurierte Adresse oder den Schlüssel nicht lesen und bewahren keine Kopie Ihrer Übermittlung auf.
   - **Lokales Modell (optional):** Statt eines BYOK-Endpunkts können Sie ein kleines GGUF-Modell herunterladen und lokal ausführen. In diesem Modus wird der ausgewählte Text auf Ihrem Gerät verarbeitet und nicht an einen Server gesendet.
+  - **Websuche (optional):** Nur wenn Sie sie einschalten, wird Ihre Frage (auf 200 Zeichen gekürzt, niemals Ihre Dokumente) an eine öffentliche Suchmaschine gesendet, ausschließlich um externe Ergebnisse abzurufen. Sie ist standardmäßig aus und kann jederzeit deaktiviert werden.
 - Bei BYOK **entscheiden Sie, wohin Ihre Inhalte gesendet werden**. Bedingungen, Preise und Sicherheit des Empfängers richten sich nach Ihrer Beziehung zu diesem Anbieter; wir sind daran nicht beteiligt und übernehmen dafür keine Verantwortung.
 
 ## 6. Optionale Gerätefunktionen
 
-Der Zugriff auf Dateien, Dokumente, das Mikrofon und die Kamera ist optional. Dateizugriff wird nur beim Importieren oder Öffnen eines Dokuments verwendet. Das Mikrofon wird nur verwendet, wenn Sie die Spracheingabe starten oder eine Aufnahme an eine Notiz anhängen; Audio wird **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert und niemals hochgeladen. Die Kamera wird nur verwendet, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen; Kamerabilder werden **auf Ihrem Gerät** verarbeitet und niemals hochgeladen. Die App fordert **keine** Berechtigung für Fotobibliothek oder Standort an und nutzt diese nicht. Wenn Sie eine Berechtigung ablehnen, funktioniert die entsprechende Funktion nicht, der Rest der App jedoch weiterhin.
+Der Zugriff auf Dateien, Dokumente, das Mikrofon und die Kamera ist optional. Dateizugriff wird nur beim Importieren oder Öffnen eines Dokuments verwendet. Das Mikrofon wird nur verwendet, wenn Sie die Spracheingabe starten oder eine Aufnahme an eine Notiz anhängen; Audio wird **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert und niemals hochgeladen. Die Kamera wird nur verwendet, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen; Kamerabilder werden **auf Ihrem Gerät** verarbeitet und niemals hochgeladen. Die App fordert **keine** Berechtigung für Fotobibliothek oder Standort an und nutzt diese nicht. Wenn Sie eine Berechtigung ablehnen, funktioniert die entsprechende Funktion nicht, der Rest der App jedoch weiterhin. Die Berechtigung für das lokale Netzwerk wird nur angefordert, wenn Sie einen LLM-Endpunkt im LAN oder „Scannen & Senden“ verwenden; Dateien werden direkt zwischen Geräten im selben lokalen Netzwerk übertragen und niemals über unsere Server.
 
 ## 7. Preis und Käufe
 
-Pro ist als einmaliger Kauf über den App Store auf Ihrem Gerät erhältlich. Apple wickelt die Zahlung ab, und die eigenen Bedingungen des Stores gelten für Abrechnung und Erstattungen. Die App selbst enthält keine Abonnements.
+Pro ist als einmaliger Kauf über den App Store auf Ihrem Gerät erhältlich. Apple wickelt die Zahlung ab, und die eigenen Bedingungen des Stores gelten für Abrechnung und Erstattungen. Die App selbst enthält keine Abonnements. Pro schaltet ein höheres KI-Nutzungskontingent, die optionale Websuche und weitere Verbesserungen frei; die genauen Vorteile werden in der Paywall in der App angezeigt.
 
 ## 8. Lizenz und Beschränkungen
 
@@ -58,11 +59,11 @@ Sie dürfen nicht: die App zurückentwickeln oder dekompilieren, außer soweit g
 
 ## 9. Dienste Dritter
 
-Die App nutzt folgende Dienste Dritter: den **LLM-Anbieter, den Sie selbst konfigurieren** (BYOK), die GitHub Pages / GitHub des Entwicklers (Remote-Konfiguration, Rechtstexte und die optionale App-Empfehlungsliste) sowie Hugging Face / hf-mirror (Bereitstellung von Sprach-, Spracherkennungs-, Embedding- und lokalen Sprachmodellen für das Gerät). Ein **BYOK-Anbieter wird allein von Ihnen gewählt und konfiguriert, und Sie entscheiden, wohin Ihre Inhalte gesendet werden**. Seine Bedingungen, Preise und Sicherheit hängen von Ihrer Beziehung zu ihm ab; wir sind für seine Handlungen oder Unterlassungen nicht verantwortlich. Ihre Nutzung dieser Dienste unterliegt deren eigenen Bedingungen.
+Die App nutzt folgende Dienste Dritter: den **LLM-Anbieter, den Sie selbst konfigurieren** (BYOK), die GitHub Pages / GitHub des Entwicklers (Remote-Konfiguration, Rechtstexte und die optionale App-Empfehlungsliste) sowie Hugging Face / hf-mirror (Bereitstellung von Sprach-, Spracherkennungs-, Embedding- und lokalen Sprachmodellen für das Gerät). Ein **BYOK-Anbieter wird allein von Ihnen gewählt und konfiguriert, und Sie entscheiden, wohin Ihre Inhalte gesendet werden**. Seine Bedingungen, Preise und Sicherheit hängen von Ihrer Beziehung zu ihm ab; wir sind für seine Handlungen oder Unterlassungen nicht verantwortlich. Wenn Sie die optionale Websuche aktivieren, wird Ihre Frage an die in Ihrer Region verwendete öffentliche Suchmaschine (Google / Bing / DuckDuckGo) gesendet. Ihre Nutzung dieser Dienste unterliegt deren eigenen Bedingungen.
 
 ## 10. Verfügbarkeit und Änderungen
 
-Wir können Funktionen verbessern, ändern oder einstellen und Updates veröffentlichen, die das Verhalten der App ändern. Wir können auch diese Bedingungen ändern; bei wesentlichen Änderungen benachrichtigen wir Sie in der App. Die weitere Nutzung nach einer Änderung bedeutet, dass Sie die überarbeiteten Bedingungen akzeptieren.
+Wir können Funktionen verbessern, ändern oder einstellen und Updates veröffentlichen, die das Verhalten der App ändern. Wir können auch diese Bedingungen ändern; bei wesentlichen Änderungen weisen wir auf dieser Seite darauf hin. Die weitere Nutzung nach einer Änderung bedeutet, dass Sie die überarbeiteten Bedingungen akzeptieren.
 
 ## 11. Gewährleistungsausschluss
 

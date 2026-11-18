@@ -22,7 +22,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <body>
 <div class="container">
 <h1>Datenschutzerklärung</h1>
-<p><strong>Zuletzt aktualisiert:</strong> 2026-11-13 · <strong>Inkrafttreten:</strong> 2026-11-12</p>
+<p><strong>Zuletzt aktualisiert:</strong> 2026-11-18 · <strong>Inkrafttreten:</strong> 2026-11-12</p>
 <h2>1. Wer wir sind</h2>
 <p>RomeoAI (die „App") ist eine lokal arbeitende Lese- und Lern-App. Verantwortlicher für Ihre personenbezogenen Daten ist <strong>songshangkun</strong> („wir"), erreichbar unter <strong>中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园</strong>.</p>
 <p>Bei Fragen, Anfragen oder Beschwerden zum Datenschutz erreichen Sie uns unter <strong>13808875@qq.com</strong>.</p>
@@ -32,7 +32,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <li>Wir <strong>verkaufen</strong> Ihre personenbezogenen Daten <strong>nicht</strong> und nutzen sie <strong>nicht</strong> für verhaltensbezogene Werbung.</li>
 <li>Diese Version der App <strong>enthält kein Werbe-SDK und kein Analyse-SDK</strong>. <strong>Pro</strong> ist ein einmaliges Freischalten über den <strong>App Store</strong>; <strong>Apple</strong> wickelt die Zahlung ab, und wir sehen Ihre Zahlungsdaten niemals.</li>
 <li>Die <strong>Websuche</strong> ist optional und standardmäßig deaktiviert. Wenn Sie sie einschalten, wird nur die von Ihnen eingegebene Frage – niemals Ihre Dokumente – an eine öffentliche Suchmaschine gesendet, und die Ergebnisse sind stets als <strong>externe Quelle (nicht überprüft)</strong> gekennzeichnet.</li>
-<li>Die App fordert die <strong>Mikrofon-Berechtigung</strong> an, ausschließlich für die optionale Spracheingabe und Notizaufnahmen, die <strong>auf Ihrem Gerät</strong> durch das Streaming-Spracherkennungsmodell transkribiert werden, sowie die <strong>Kamera-Berechtigung</strong>, die nur verwendet wird, wenn Sie „Scannen &amp; Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen. Audio und Kamerabilder werden niemals hochgeladen. Fotobibliothek- und Standort-Berechtigungen werden nicht angefordert. Dokumente und Bilder werden ausschließlich über die System-Dateiauswahl importiert; die Texterkennung (OCR) läuft <strong>vollständig auf Ihrem Gerät</strong>.</li>
+<li>Die App fordert die <strong>Mikrofon-Berechtigung</strong> an, ausschließlich für die optionale Spracheingabe und Notizaufnahmen, die <strong>auf Ihrem Gerät</strong> durch das Streaming-Spracherkennungsmodell transkribiert werden, sowie die <strong>Kamera-Berechtigung</strong>, die nur verwendet wird, wenn Sie „Scannen &amp; Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen. Audio und Kamerabilder werden niemals hochgeladen. Die Berechtigung für das lokale Netzwerk wird nur verwendet, um einen von Ihnen im lokalen Netzwerk konfigurierten LLM-Endpunkt zu erreichen und beim „Scannen &amp; Senden“ Dateien direkt an ein anderes RomeoAI-Gerät im selben Netzwerk zu übertragen; Daten gehen nur an die von Ihnen gewählte Adresse oder das Gerät und werden niemals zu uns hochgeladen. Fotobibliothek- und Standort-Berechtigungen werden nicht angefordert. Dokumente und Bilder werden über die System-Dateiauswahl, „Von einem Link“ oder „Scannen &amp; Senden“ importiert; die Texterkennung (OCR) läuft <strong>vollständig auf Ihrem Gerät</strong>.</li>
 <li>KI-Funktionen laufen entweder auf einem <strong>LLM-Endpunkt, den Sie selbst konfigurieren</strong>, oder mit einem <strong>auf Ihr Gerät heruntergeladenen lokalen Modell</strong> – siehe Abschnitt 4.</li>
 </ul>
 <h2>3. Welche Informationen wir verarbeiten</h2>
@@ -92,7 +92,8 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <p>Wir halten keine serverseitige Kopie der oben genannten Daten und können sie nicht für Sie wiederherstellen. Bitte sichern Sie Ihre Daten selbst.</p>
 <h3>3.2 Informationen, die nur bei Nutzung bestimmter Funktionen verarbeitet werden</h3>
 <ul>
-<li><strong>Dateien / Dokumente (optional).</strong> Beim Import eines Dokuments oder Bildes liest die App nur die Dateien, die Sie in der System-Dateiauswahl auswählen. Nichts wird auf einen von uns betriebenen Server hochgeladen.</li>
+<li><strong>Dateien / Dokumente (optional).</strong> Beim Import eines Dokuments oder Bildes liest die App nur die Dateien, die Sie über die System-Dateiauswahl, „Von einem Link“ oder „Scannen &amp; Senden“ auswählen. Nichts wird auf einen von uns betriebenen Server hochgeladen.</li>
+<li><strong>Übertragung im lokalen Netzwerk (optional).</strong> Wenn Sie „Scannen &amp; Senden“ wählen, überträgt die App Dateien direkt zu oder von einem anderen RomeoAI-Gerät im selben lokalen Netzwerk; Dateien laufen nicht über unsere Server. Sie können die Berechtigung für das lokale Netzwerk ablehnen und stattdessen die Dateiauswahl oder andere Importwege nutzen.</li>
 <li><strong>Texterkennung auf dem Gerät (OCR).</strong> Bilder und gescannte PDF-Seiten werden lokal durch die ML-Kit-Texterkennung auf dem Gerät erkannt. Bilder verlassen Ihr Gerät nie.</li>
 <li><strong>Sprachsynthese auf dem Gerät (TTS).</strong> Dokumente werden von Sprachmodellen vorgelesen, die Sie herunterladen und lokal ausführen. Text wird nirgendwohin gesendet.</li>
 <li><strong>Spracheingabe und Notizaufnahmen (optional).</strong> Wenn Sie Text diktieren oder eine Aufnahme an eine Notiz anhängen, nutzt die App das Mikrofon und ein Streaming-Spracherkennungsmodell, das <strong>vollständig auf Ihrem Gerät</strong> läuft. Audio wird lokal in Text umgewandelt und nicht hochgeladen. Sie können die Mikrofon-Berechtigung ablehnen; Lesen, KI und andere Funktionen bleiben verfügbar.</li>
@@ -103,8 +104,8 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <ol>
 <li><strong>KI-Verarbeitung (optional).</strong> Wenn Sie KI-Erklärungen, Zusammenfassungen, Rückfragen oder Schnellaktionen nutzen, wird der von Ihnen markierte Text bzw. der relevante Auszug an den <strong>LLM-Endpunkt gesendet, den Sie selbst</strong> unter Einstellungen → KI-Dienst <strong>konfiguriert haben</strong>. Empfänger ist der von Ihnen gewählte Anbieter; wir betreiben ihn nicht, können die konfigurierte Adresse oder den Schlüssel nicht lesen und bewahren keine Kopie Ihrer Übermittlung auf. Bitte prüfen Sie die Datenschutzerklärung dieses Anbieters.</li>
 <li><strong>Remote-Konfiguration und Dokumentbereitstellung.</strong> Die App lädt Konfigurationsdateien, Rechtstexte und die optionale App-Empfehlungsliste von den GitHub Pages des Entwicklers und lädt Sprach-, Spracherkennungs-, Embedding- und lokale Sprachmodelle aus dem Modell-Repository (Hugging Face / hf-mirror). Diese Anfragen enthalten keine Dokumentinhalte, Leseverläufe, Audiodaten oder personenbezogenen Kennungen.</li>
-<li><strong>Von Ihnen ausgelöste Netzwerkzugriffe.</strong> Das Öffnen eines Bildes oder Links in einem Dokument überträgt für sich genommen nichts; die App enthält keine Browser-, Tracking- oder Werbekomponenten.</li>
-<li><strong>Websuche (optional).</strong> Wenn Sie die Websuche in einer Frage-und-Antwort-Ansicht einschalten, wird die von Ihnen eingegebene Frage (auf 200 Zeichen gekürzt) an eine öffentliche Suchmaschine gesendet – Bing für das chinesische Festland, DuckDuckGo oder Bing andernorts –, um Ergebnisse abzurufen. Es werden nur Ergebnistitel und kurze Auszüge ausgewertet; die Ergebnisseiten selbst werden nicht heruntergeladen oder gespeichert. Ihre Dokumente, Auszüge, Leseverläufe und Notizen sind niemals Teil dieser Anfrage. Abfragen werden in keiner von uns kontrollierten Datenbank gespeichert; bei wiederholter gleicher Frage innerhalb von 15 Minuten kann ein lokaler In-Memory-Cache wiederverwendet werden. Webergebnisse sind als <strong>externe Quelle (nicht überprüft)</strong> gekennzeichnet – prüfen Sie stets die Originalseite.</li>
+<li><strong>Von Ihnen ausgelöste Netzwerkzugriffe.</strong> Das Öffnen eines Bildes oder Links in einem Dokument überträgt für sich genommen nichts; die App enthält keine Browser-, Tracking- oder Werbekomponenten. Wenn Sie „Von einem Link“ verwenden, ruft die App die Datei direkt von der von Ihnen eingegebenen URL ab; diese Anfrage wird von der Zielseite nach deren eigener Richtlinie verarbeitet, und nichts anderes wird hochgeladen.</li>
+<li><strong>Websuche (optional).</strong> Wenn Sie die Websuche in einer Frage-und-Antwort-Ansicht einschalten, wird die von Ihnen eingegebene Frage (auf 200 Zeichen gekürzt) an eine öffentliche Suchmaschine gesendet – Google zuerst; ist Google nicht erreichbar, DuckDuckGo oder Bing –, um Ergebnisse abzurufen. Es werden nur Ergebnistitel und kurze Auszüge ausgewertet; die Ergebnisseiten selbst werden nicht heruntergeladen oder gespeichert. Ihre Dokumente, Auszüge, Leseverläufe und Notizen sind niemals Teil dieser Anfrage. Abfragen werden in keiner von uns kontrollierten Datenbank gespeichert; bei wiederholter gleicher Frage innerhalb von 15 Minuten kann ein lokaler In-Memory-Cache wiederverwendet werden. Webergebnisse sind als <strong>externe Quelle (nicht überprüft)</strong> gekennzeichnet – prüfen Sie stets die Originalseite.</li>
 </ol>
 <h2>4. KI-Funktionen, einfach erklärt</h2>
 <ul>
@@ -143,7 +144,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <td>Bereitstellung von On-Device-Modellen</td>
 </tr>
 <tr>
-<td>Die Suchmaschine, die Sie über die Websuche erreichen (Bing / DuckDuckGo)</td>
+<td>Die Suchmaschine, die Sie über die Websuche erreichen (Google / Bing / DuckDuckGo)</td>
 <td>Die von Ihnen übermittelte Frage, nur solange die Websuche eingeschaltet ist</td>
 <td>Abruf der von Ihnen angeforderten externen Ergebnisse</td>
 </tr>
@@ -166,7 +167,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <p>Ihre Rechte hängen von Ihrem Wohnort ab. Unabhängig davon können Sie jederzeit: optionale Berechtigungen ablehnen oder widerrufen; Dokumente und ihre Daten in der App löschen; KI-Funktionen nicht mehr nutzen; oder sich mit einer Anfrage an uns wenden.</p>
 <p>Da Ihre Daten lokal liegen, ist der schnellste Weg zur Ausübung von Auskunft, Berichtigung, Übertragbarkeit oder Löschung direkt in der App.</p>
 <h2>11. Änderungen dieser Erklärung</h2>
-<p>Wir können diese Erklärung aktualisieren. In diesem Fall ändern wir das oben genannte Datum und benachrichtigen Sie bei wesentlichen Änderungen in der App. Die weitere Nutzung nach einer Aktualisierung bedeutet, dass Sie die überarbeitete Erklärung akzeptieren.</p>
+<p>Wir können diese Erklärung aktualisieren. In diesem Fall ändern wir das oben genannte Datum und heben wesentliche Änderungen auf dieser Seite hervor. Die weitere Nutzung nach einer Aktualisierung bedeutet, dass Sie die überarbeitete Erklärung akzeptieren.</p>
 <h2>12. Kontakt</h2>
 <p>Datenschutzfragen und Anfragen: <strong>13808875@qq.com</strong>
 Postanschrift: <strong>中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园</strong></p>

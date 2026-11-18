@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>RomeoAI Support</h1>
-  <p class="muted">A local-first reading and study app for iPhone and Android — import documents, read and annotate, listen with on-device speech, and study with AI you control.</p>
+  <p class="muted">A local-first reading and study app for iPhone, iPad and Android — import documents, read and annotate, listen with on-device speech, and study with AI you control.</p>
 
   <h2>Contact</h2>
   <p>Email: <a href="mailto:13808875@qq.com">13808875@qq.com</a></p>
@@ -32,10 +32,10 @@
 
   <details>
     <summary>How do I import a document?</summary>
-    <p>Open the app → <strong>Library → + (Import)</strong> and pick one or more files with the system file picker.
-       Supported formats are PDF, EPUB, DOCX, PPTX, XLSX, TXT, Markdown, HTML, CSV and images
-       (PNG, JPG, JPEG, GIF, WEBP, BMP). Imported files and their extracted text stay on your device and are
-       never uploaded to a server we operate.</p>
+    <p>Open the app → <strong>Library → + (Import)</strong> and pick one or more files with the system file picker, or use
+       <strong>From Link</strong> to fetch a public https document by URL. Supported formats are PDF, EPUB, DOCX, PPTX, XLSX,
+       TXT, Markdown, HTML, CSV and images (PNG, JPG, JPEG, GIF, WEBP, BMP). Imported files and their extracted text stay
+       on your device and are never uploaded to a server we operate.</p>
   </details>
 
   <details>
@@ -53,7 +53,7 @@
       <li><strong>Your own LLM endpoint (BYOK)</strong> — enter an OpenAI-compatible address, model name and API key.
           The provider is chosen by you; we do not operate it and cannot read your address or key.</li>
       <li><strong>On-device model (GGUF)</strong> — download a small model and run it locally. No text leaves the device,
-          but the model needs enough free memory on your phone.</li>
+          but the model needs enough free memory on your device.</li>
     </ul>
     <p>If neither is configured, AI actions stay disabled; reading, search, OCR and speech still work.</p>
   </details>
@@ -92,17 +92,46 @@
   <details>
     <summary>Where is my data stored? Can I back it up?</summary>
     <p>Your library, imported files, notes, summaries, chat history, recordings and settings are stored on your device.
-       We run no account system and keep no server-side copy. Uninstalling the app removes this data, so keep your own
+       We run no account system and keep no server-side copy. Open <strong>Settings → Backup &amp; Restore</strong> to export
+       the whole library to one file, or to restore from a backup. Uninstalling the app removes this data, so keep your own
        backups of the original documents and any notes you need.</p>
   </details>
 
   <details>
     <summary>Does the app collect data, show ads or use analytics?</summary>
-    <p>No. This version contains <strong>no ads and no third-party analytics SDK</strong>. Pro is a one-time purchase handled by the App Store; there are no subscriptions.
-       The only outbound requests are: optional AI calls to the endpoint you configure, fetching remote configuration
-       and legal documents from the developer's GitHub Pages, downloading models from Hugging Face / hf-mirror, and
-       loading the optional app-recommendation list. None of these requests include your document content.
+    <p>No. This version contains <strong>no ads and no third-party analytics SDK</strong>. On iOS, Pro is a one-time
+       in-app purchase handled by the App Store; on Android no purchase channel is available in this version. There are
+       no subscriptions.
+       The only outbound requests are: optional AI calls to the endpoint you configure; optional web search (your question
+       only, when you enable it); importing a file from a link you enter; fetching remote configuration and legal documents
+       from the developer's GitHub Pages; downloading models from Hugging Face / hf-mirror; and loading the optional
+       app-recommendation list. None of these requests include your document content.
        See our <a href="legal/privacy_en.html">Privacy Policy</a> for details.</p>
+  </details>
+
+  <details>
+    <summary>What does Pro include, and how do I restore it?</summary>
+    <p>Pro is a <strong>one-time purchase</strong> (no subscription) available on iOS through the App Store. It unlocks a
+       higher AI usage quota and optional web search; the exact benefits are shown on the paywall.
+       If you reinstall the app or switch devices, open the paywall and tap <strong>Restore purchase</strong>.
+       Payments and refunds are handled by Apple under the App Store terms. Purchases are not available on Android in
+       this version.</p>
+  </details>
+
+  <details>
+    <summary>Does web search send my documents?</summary>
+    <p>No. Web search is <strong>off by default</strong>. When you turn it on in a Q&amp;A screen, only the question you typed
+       (up to 200 characters) is sent to a public search engine (Google first; DuckDuckGo or Bing when Google is unreachable).
+       Documents, excerpts, notes and reading history are never included. Results are marked as an
+       <strong>unverified external source</strong>. You can turn search off at any time. Web search is a Pro feature.</p>
+  </details>
+
+  <details>
+    <summary>How do I send a document to another device?</summary>
+    <p>In the library, tap <strong>+</strong> → <strong>Scan &amp; Send</strong>. One device shows a QR code and a local
+       address; the other scans it (or opens the address in a browser) and can pick documents from its library or upload
+       files. Files travel directly over your local network and never through our servers. On iOS, allow the local-network
+       permission when prompted; the transfer service stops when the dialog closes.</p>
   </details>
 
   <details>
@@ -125,7 +154,7 @@
       <a href="legal/privacy_en.html">Privacy Policy</a> ·
       <a href="legal/terms_en.html">Terms of Service</a>
     </p>
-    <p class="muted">RomeoAI is provided by songshangkun. Last updated: 2026-11-12.</p>
+    <p class="muted">RomeoAI is provided by songshangkun. Last updated: 2026-11-18.</p>
   </footer>
 </main>
 </body>

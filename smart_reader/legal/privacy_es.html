@@ -22,7 +22,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <body>
 <div class="container">
 <h1>Política de privacidad</h1>
-<p><strong>Última actualización:</strong> 2026-11-13 · <strong>Vigencia:</strong> 2026-11-12</p>
+<p><strong>Última actualización:</strong> 2026-11-18 · <strong>Vigencia:</strong> 2026-11-12</p>
 <h2>1. Quiénes somos</h2>
 <p>RomeoAI (la «App») es una aplicación de lectura y estudio que funciona en local. El responsable del tratamiento de tus datos personales es <strong>songshangkun</strong> («nosotros»), con dirección de contacto: <strong>中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园</strong>.</p>
 <p>Para cualquier pregunta, solicitud o reclamación sobre privacidad, escríbenos a <strong>13808875@qq.com</strong>.</p>
@@ -32,7 +32,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <li><strong>No vendemos</strong> tus datos personales y <strong>no</strong> los usamos para publicidad conductual.</li>
 <li>Esta versión de la App <strong>no incluye SDK de publicidad ni de analítica</strong>. <strong>Pro</strong> es un desbloqueo único que se compra a través del <strong>App Store</strong>; <strong>Apple</strong> procesa el pago y nosotros nunca vemos los datos de tu pago.</li>
 <li>La <strong>búsqueda web</strong> es opcional y está desactivada por defecto. Cuando la activas, solo la pregunta que escribiste —nunca tus documentos— se envía a un motor de búsqueda público, y los resultados siempre se etiquetan como <strong>fuente externa (no verificada)</strong>.</li>
-<li>La App solicita el <strong>permiso de micrófono</strong>, usado exclusivamente para la entrada de voz opcional y las grabaciones de notas, que se transcriben <strong>en tu dispositivo</strong> con el modelo de reconocimiento de voz en streaming, y el <strong>permiso de cámara</strong>, usado solo cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo RomeoAI. El audio y las imágenes de la cámara nunca se suben. No se solicitan permisos de fototeca ni ubicación. Los documentos e imágenes se importan mediante el selector de archivos del sistema, y el OCR se ejecuta <strong>íntegramente en tu dispositivo</strong>.</li>
+<li>La App solicita el <strong>permiso de micrófono</strong>, usado exclusivamente para la entrada de voz opcional y las grabaciones de notas, que se transcriben <strong>en tu dispositivo</strong> con el modelo de reconocimiento de voz en streaming, y el <strong>permiso de cámara</strong>, usado solo cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo RomeoAI. El audio y las imágenes de la cámara nunca se suben. El permiso de red local se usa solo para acceder a un servidor LLM que hayas configurado en tu red local y, con «Escanear y enviar», para transferir archivos directamente a otro dispositivo RomeoAI de la misma red; los datos solo van a la dirección o al dispositivo que elijas y nunca se nos suben. No se solicitan permisos de fototeca ni ubicación. Los documentos e imágenes se importan mediante el selector de archivos del sistema, «Desde un enlace» o «Escanear y enviar», y el OCR se ejecuta <strong>íntegramente en tu dispositivo</strong>.</li>
 <li>Las funciones de IA se ejecutan en un <strong>servidor LLM que tú mismo configuras</strong> o con un <strong>modelo local que descargas en tu dispositivo</strong>; consulta la sección 4.</li>
 </ul>
 <h2>3. Información que tratamos</h2>
@@ -92,7 +92,8 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <p>No conservamos ninguna copia de lo anterior en servidores y no podemos recuperarlo por ti. Haz tus propias copias de seguridad.</p>
 <h3>3.2 Información tratada solo al usar una función concreta</h3>
 <ul>
-<li><strong>Archivos / Documentos (opcional).</strong> Al importar un documento o una imagen, la App lee únicamente los archivos que eliges en el selector del sistema. Nada se sube a un servidor nuestro.</li>
+<li><strong>Archivos / Documentos (opcional).</strong> Al importar un documento o una imagen, la App lee únicamente los archivos que eliges en el selector del sistema, «Desde un enlace» o «Escanear y enviar». Nada se sube a un servidor nuestro.</li>
+<li><strong>Transferencia en red local (opcional).</strong> Cuando eliges «Escanear y enviar», la App transfiere archivos directamente hacia o desde otro dispositivo RomeoAI de la misma red local; los archivos no pasan por nuestros servidores. Puedes rechazar el permiso de red local y usar el selector de archivos u otros métodos de importación.</li>
 <li><strong>Reconocimiento de texto en el dispositivo (OCR).</strong> Las imágenes y las páginas escaneadas de PDF se reconocen localmente con el componente de reconocimiento de texto de ML Kit en el dispositivo. Las imágenes nunca salen de tu dispositivo.</li>
 <li><strong>Síntesis de voz en el dispositivo (TTS).</strong> Los documentos se leen con modelos de voz que descargas y ejecutas localmente. El texto no se envía a ninguna parte.</li>
 <li><strong>Entrada de voz y grabaciones de notas (opcional).</strong> Cuando dictas texto o adjuntas una grabación a una nota, la App usa el micrófono y un modelo de reconocimiento de voz en streaming que se ejecuta <strong>íntegramente en tu dispositivo</strong>. El audio se convierte en texto localmente y no se sube. Puedes rechazar el permiso de micrófono; la lectura, la IA y las demás funciones siguen funcionando.</li>
@@ -103,8 +104,8 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <ol>
 <li><strong>Procesamiento con IA (opcional).</strong> Cuando usas explicaciones, resúmenes, preguntas de seguimiento o acciones rápidas con IA, el texto seleccionado o el fragmento relevante se envía al <strong>servidor LLM que tú has configurado</strong> en Ajustes → Servicio de IA. El destinatario es el proveedor que elijas; no lo operamos, no podemos leer la dirección ni la clave que configures y no conservamos copia de lo que envíes. Revisa la política de privacidad de ese proveedor.</li>
 <li><strong>Configuración remota y entrega de documentos.</strong> La App obtiene archivos de configuración, textos legales y la lista opcional de apps recomendadas de las GitHub Pages del desarrollador, y descarga modelos de voz, reconocimiento de voz, embeddings y modelos de lenguaje locales del repositorio de modelos (Hugging Face / hf-mirror). Estas solicitudes no incluyen el contenido de tus documentos, tu historial de lectura, audio ni identificadores personales.</li>
-<li><strong>Accesos a la red que tú inicias.</strong> Abrir una imagen o un enlace dentro de un documento no sube nada por sí mismo; la App no incluye componentes de navegación, seguimiento ni publicidad.</li>
-<li><strong>Búsqueda web (opcional).</strong> Cuando activas la búsqueda web en una pantalla de preguntas y respuestas, la pregunta que escribiste (truncada a 200 caracteres) se envía a un motor de búsqueda público —Bing para China continental, DuckDuckGo o Bing en el resto del mundo— para obtener resultados. Solo se analizan los títulos y los fragmentos breves de los resultados; las páginas de resultados en sí no se descargan ni se almacenan. Tus documentos, fragmentos, historial de lectura y anotaciones nunca se incluyen en esa solicitud. Las consultas no se escriben en ninguna base de datos que controlemos; repetir la misma pregunta en un plazo de 15 minutos puede reutilizar una caché local en memoria. Los resultados web se marcan como <strong>fuente externa (no verificada)</strong>; comprueba siempre la página original.</li>
+<li><strong>Accesos a la red que tú inicias.</strong> Abrir una imagen o un enlace dentro de un documento no sube nada por sí mismo; la App no incluye componentes de navegación, seguimiento ni publicidad. Cuando usas «Desde un enlace», la App solicita el archivo directamente a la URL que introduces; esa solicitud la gestiona el sitio de destino según su propia política y no se sube nada más.</li>
+<li><strong>Búsqueda web (opcional).</strong> Cuando activas la búsqueda web en una pantalla de preguntas y respuestas, la pregunta que escribiste (truncada a 200 caracteres) se envía a un motor de búsqueda público —Google primero y, si Google no está disponible, DuckDuckGo o Bing— para obtener resultados. Solo se analizan los títulos y los fragmentos breves de los resultados; las páginas de resultados en sí no se descargan ni se almacenan. Tus documentos, fragmentos, historial de lectura y anotaciones nunca se incluyen en esa solicitud. Las consultas no se escriben en ninguna base de datos que controlemos; repetir la misma pregunta en un plazo de 15 minutos puede reutilizar una caché local en memoria. Los resultados web se marcan como <strong>fuente externa (no verificada)</strong>; comprueba siempre la página original.</li>
 </ol>
 <h2>4. Funciones de IA, en palabras sencillas</h2>
 <ul>
@@ -143,7 +144,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <td>Entrega de modelos para el dispositivo</td>
 </tr>
 <tr>
-<td>El motor de búsqueda al que accedes mediante la búsqueda web (Bing / DuckDuckGo)</td>
+<td>El motor de búsqueda al que accedes mediante la búsqueda web (Google / Bing / DuckDuckGo)</td>
 <td>La pregunta que enviaste, solo mientras la búsqueda web está activada</td>
 <td>Obtener los resultados externos que solicitaste</td>
 </tr>
@@ -166,7 +167,7 @@ hr{border:none;border-top:1px solid #e0e0e0;margin:2em 0;}
 <p>Tus derechos dependen de dónde residas. Allí donde estés, puedes en cualquier momento: rechazar o revocar permisos opcionales; borrar documentos y sus datos desde la App; dejar de usar las funciones de IA; o dirigirnos una solicitud.</p>
 <p>Como tus datos son locales, la forma más rápida de ejercer el acceso, la rectificación, la portabilidad o el borrado es directamente en la App.</p>
 <h2>11. Cambios en esta política</h2>
-<p>Podemos actualizar esta política. Cuando lo hagamos, cambiaremos la fecha indicada arriba y, si el cambio es sustancial, te avisaremos en la App. Seguir usando la App tras una actualización significa que aceptas la política revisada.</p>
+<p>Podemos actualizar esta política. Cuando lo hagamos, cambiaremos la fecha indicada arriba y, si el cambio es sustancial, lo destacaremos en esta página. Seguir usando la App tras una actualización significa que aceptas la política revisada.</p>
 <h2>12. Contacto</h2>
 <p>Preguntas y solicitudes de privacidad: <strong>13808875@qq.com</strong>
 Dirección postal: <strong>中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园</strong></p>

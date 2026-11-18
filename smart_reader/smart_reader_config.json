@@ -100,9 +100,16 @@
     "cache_ttl_min": 15,
     "min_interval_ms": 1000,
     "query_max_chars": 200,
+    "_endpoints_comment": "优先 Google（基础 HTML 版）；timeout_ms 单独设短，不可达时尽快回退，且失败端点会冷却 5 分钟。cn 地区回退 Bing 中国站，default 回退 DuckDuckGo / Bing 国际站。",
     "region": {
       "cn": {
         "endpoints": [
+          {
+            "id": "google_html",
+            "url": "https://www.google.com/search?q={q}&num=10&gbv=1&pws=0",
+            "parser": "google_html",
+            "timeout_ms": 4000
+          },
           {
             "id": "bing_cn",
             "url": "https://cn.bing.com/search?q={q}",
@@ -112,6 +119,12 @@
       },
       "default": {
         "endpoints": [
+          {
+            "id": "google_html",
+            "url": "https://www.google.com/search?q={q}&num=10&gbv=1&pws=0",
+            "parser": "google_html",
+            "timeout_ms": 4000
+          },
           {
             "id": "ddg_html",
             "url": "https://html.duckduckgo.com/html/?q={q}",
@@ -127,6 +140,7 @@
     },
     "_blocked_domains_comment": "搜索结果里属于搜索引擎自身/聚合跳转的域名，一律丢弃（避免引用卡点回到搜索页）。",
     "blocked_domains": [
+      "google.com",
       "bing.com",
       "duckduckgo.com",
       "microsoft.com"

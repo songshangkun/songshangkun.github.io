@@ -1,7 +1,7 @@
 {
   "promo_catalog": {
     "schemaVersion": 2,
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-11-18",
     "blocks": [
       {
         "type": "hero_banner",
@@ -120,6 +120,57 @@
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/a4/d2/68a4d2f4-d023-ed75-cf7f-fec470d7b869/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-14_at_12.20.41.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/bf/47/e2bf47d5-6b36-385a-a7fe-d393bd139102/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-14_at_12.24.14.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/53/58/d953587d-eaa4-dc9d-0a12-837a88003921/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-09-14_at_12.23.38.png/750x1624bb.jpg"
+            ],
+            "pinned": false
+          },
+          {
+            "id": "watchlingo",
+            "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/e5/83/d0e58323-1686-f25c-5dd1-a35e0525f84b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+            "appStoreId": "6820892286",
+            "appStoreUrl": "https://apps.apple.com/fr/app/watchlingo/id6820892286",
+            "name": {
+              "zh": "Watchlingo：视频语言学习",
+              "en": "Watchlingo: Video Language Learning",
+              "de": "GoMediaLingo: Sprachen per Video",
+              "fr": "Watchlingo : Langues en vidéo",
+              "es": "MediaLingoFr: Idiomas en vídeo",
+              "ja": "MediaLingoFr：動画で言語学習",
+              "ko": "MediaLingoFr: 영상 언어 학습"
+            },
+            "tagline": {
+              "zh": "看视频学语言，字幕即教材",
+              "en": "Learn Languages by Video",
+              "de": "Sprachen lernen mit Videos",
+              "fr": "Apprendre les langues en vidéo",
+              "es": "Aprende idiomas con vídeos",
+              "ja": "動画で言語を学ぼう",
+              "ko": "영상으로 언어 배우기"
+            },
+            "category": {
+              "zh": "教育",
+              "en": "Education",
+              "de": "Bildung",
+              "fr": "Éducation",
+              "es": "Educación",
+              "ja": "教育",
+              "ko": "교육"
+            },
+            "detail": {
+              "zh": "用原声视频学语言：实时双语字幕、点词即查、整句 AI 讲解，自动转录并总结整集内容，生词与笔记直接沉淀成自己的学习材料。",
+              "en": "Learn languages from real videos: live dual-language subtitles, tap any word for an instant explanation, sentence-level AI breakdowns, automatic transcription and episode summaries — with words and notes saved as your own study material.",
+              "de": "Sprachen lernen mit echten Videos: zweisprachige Live-Untertitel, jedes Wort antippen und sofort erklärt bekommen, KI-Erklärungen auf Satzebene, automatische Transkription und Zusammenfassungen – Wörter und Notizen werden zu deinem eigenen Lernmaterial.",
+              "fr": "Apprenez les langues avec de vraies vidéos : sous-titres bilingues en direct, définition instantanée au toucher, explications IA phrase par phrase, transcription et résumé automatiques — vos mots et notes deviennent votre propre matériel d'étude.",
+              "es": "Aprende idiomas con vídeos reales: subtítulos bilingües en directo, definición al tocar cualquier palabra, explicaciones de IA por frase, transcripción y resumen automáticos; tus palabras y notas se convierten en tu propio material de estudio.",
+              "ja": "本物の動画で言語を学ぶ：リアルタイムの二言語字幕、単語をタップするだけで即解説、文単位のAI解説、自動文字起こしと要約。覚えた単語とノートはそのまま自分の学習教材に。",
+              "ko": "실제 영상으로 언어를 배우세요: 실시간 이중 자막, 단어를 탭하면 즉시 설명, 문장 단위 AI 해설, 자동 전사와 요약. 저장한 단어와 노트가 곧 나만의 학습 자료가 됩니다."
+            },
+            "screenshots": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/10/78/af10787c-a472-b3fa-fe38-ecd4bf279528/_U622a_U5c4f_2026-10-29_22.00.31_modify.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/e1/c6/4de1c6b3-4a57-fffa-523b-e43a1f26054c/_U622a_U5c4f_2026-10-29_22.01.06_modify.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/de/29/dfde293c-da12-8967-4d82-6c801a9fc18f/_U622a_U5c4f_2026-10-29_22.01.28_modify.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/34/4f/a2344fe8-5d0f-a2e9-75e4-ed6a1005e634/_U622a_U5c4f_2026-10-29_22.00.54_modify.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/a5/34/f4a534d8-f01c-eaa5-f665-b3d2cdb59dfc/_U622a_U5c4f_2026-10-29_22.02.40_modify.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/da/6c/71da6c1d-ad48-e634-4999-eba975979677/_U622a_U5c4f_2026-10-29_21.59.16_modify.png/750x1624bb.jpg"
             ],
             "pinned": false
           }

@@ -4,7 +4,7 @@ title: Termini di servizio
 
 # Termini di servizio
 
-**Ultimo aggiornamento:** 2026-11-12 · **In vigore dal:** 2026-11-12
+**Ultimo aggiornamento:** 2026-11-18 · **In vigore dal:** 2026-11-12
 
 ## 1. Accordo
 
@@ -14,7 +14,7 @@ Domande: **13808875@qq.com**
 
 ## 2. Che cos'è l'App
 
-RomeoAI è un'app di lettura e studio che funziona **in locale**. Ti aiuta a importare documenti (PDF, EPUB, Office, testo e immagini), a reimpaginarli e leggerli, a cercare nella libreria, ad annotare e riassumere contenuti e ad ascoltare i documenti con la sintesi vocale eseguita sul dispositivo. Supporta inoltre input vocale e registrazioni delle note facoltativi, ricerca semantica (RAG), chat con i documenti, riassunti completi e azioni rapide di IA. Le funzioni di IA possono essere eseguite su un endpoint LLM che configuri tu stesso o su un piccolo modello che scarichi ed esegui sul tuo dispositivo.
+RomeoAI è un'app di lettura e studio che funziona **in locale**. Ti aiuta a importare documenti (PDF, EPUB, Office, testo e immagini), a reimpaginarli e leggerli, a cercare nella libreria, ad annotare e riassumere contenuti e ad ascoltare i documenti con la sintesi vocale eseguita sul dispositivo. Supporta inoltre input vocale e registrazioni delle note facoltativi, ricerca semantica (RAG), chat con i documenti, riassunti completi, azioni rapide di IA e una ricerca web facoltativa. Le funzioni di IA possono essere eseguite su un endpoint LLM che configuri tu stesso o su un piccolo modello che scarichi ed esegui sul tuo dispositivo.
 
 La tua libreria, i file importati, le note, i riassunti e le impostazioni sono memorizzati sul tuo dispositivo. Non gestiamo account utente e non conserviamo sui nostri server copie dei tuoi dati di lettura.
 
@@ -36,19 +36,20 @@ L'App può spiegare passaggi, tradurre, riassumere e rispondere a domande. Quest
 
 - I risultati di IA sono un **suggerimento**. Resti responsabile del modo in cui li usi e dovresti verificare le informazioni importanti sul documento originale o su un'altra fonte.
 - I risultati di IA **non** costituiscono consulenza professionale, legale, medica o di altro tipo.
-- RomeoAI offre due tipi di elaborazione:
+- RomeoAI offre le seguenti modalità di elaborazione:
   - **Elaborazione sul dispositivo:** estrazione del testo, OCR, indicizzazione full-text e sintesi vocale vengono eseguite localmente con componenti e modelli presenti sul dispositivo. **I tuoi documenti e le tue immagini non lasciano il dispositivo per queste operazioni.**
   - **Endpoint LLM configurato dall'utente (BYOK):** spiegazioni, riassunti, traduzioni e domande e risposte vengono prodotti inviando il testo selezionato all'**indirizzo e alla chiave LLM che inserisci tu stesso** in Impostazioni → Servizio IA. Il fornitore lo scegli tu; non lo gestiamo, non possiamo leggere l'indirizzo o la chiave che configuri e non conserviamo copia di ciò che invii.
   - **Modello locale (facoltativo):** invece di un endpoint BYOK, puoi scaricare un piccolo modello GGUF ed eseguirlo localmente. In questa modalità il testo selezionato viene elaborato sul tuo dispositivo e non viene inviato a nessun server.
+  - **Ricerca web (facoltativa):** Solo se la attivi, la tua domanda (troncata a 200 caratteri, mai i tuoi documenti) viene inviata a un motore di ricerca pubblico, esclusivamente per ottenere risultati esterni. È disattivata per impostazione predefinita e può essere disattivata in qualsiasi momento.
 - Con BYOK, **sei tu a decidere dove vengono inviati i tuoi contenuti**. I termini, i prezzi e la sicurezza del destinatario dipendono dal tuo rapporto con quel fornitore; non ne siamo parte e non assumiamo alcuna responsabilità.
 
 ## 6. Funzioni opzionali del dispositivo
 
-L'accesso a file, documenti, microfono e fotocamera è facoltativo. L'accesso ai file viene usato solo quando importi o apri un documento. Il microfono viene usato solo quando avvii l'input vocale o alleghi una registrazione a una nota; l'audio viene trascritto **sul tuo dispositivo** dal modello di riconoscimento vocale in streaming e non viene mai caricato. La fotocamera viene usata solo quando scegli «Scansiona e invia» per leggere il codice QR mostrato da un altro dispositivo RomeoAI; le immagini vengono elaborate **sul tuo dispositivo** e non vengono mai caricate. L'App **non** richiede né utilizza la libreria foto o i servizi di localizzazione. Se rifiuti un permesso, la funzione che lo richiede non funzionerà, ma il resto dell'App sì.
+L'accesso a file, documenti, microfono e fotocamera è facoltativo. L'accesso ai file viene usato solo quando importi o apri un documento. Il microfono viene usato solo quando avvii l'input vocale o alleghi una registrazione a una nota; l'audio viene trascritto **sul tuo dispositivo** dal modello di riconoscimento vocale in streaming e non viene mai caricato. La fotocamera viene usata solo quando scegli «Scansiona e invia» per leggere il codice QR mostrato da un altro dispositivo RomeoAI; le immagini vengono elaborate **sul tuo dispositivo** e non vengono mai caricate. L'App **non** richiede né utilizza la libreria foto o i servizi di localizzazione. Se rifiuti un permesso, la funzione che lo richiede non funzionerà, ma il resto dell'App sì. Il permesso di rete locale viene richiesto solo quando usi un endpoint LLM sulla rete locale o «Scansiona e invia»; i file vengono trasferiti direttamente tra dispositivi sulla stessa rete locale e mai tramite i nostri server.
 
 ## 7. Prezzo e acquisti
 
-Pro è disponibile come acquisto una tantum tramite l'App Store sul tuo dispositivo. Apple elabora il pagamento e i termini dello store regolano fatturazione e rimborsi. L'App stessa non prevede alcun abbonamento.
+Pro è disponibile come acquisto una tantum tramite l'App Store sul tuo dispositivo. Apple elabora il pagamento e i termini dello store regolano fatturazione e rimborsi. L'App stessa non prevede alcun abbonamento. Pro sblocca una quota di utilizzo dell'IA più alta, la ricerca web facoltativa e altri miglioramenti; i vantaggi esatti sono mostrati nella schermata di acquisto dell'App.
 
 ## 8. Licenza e restrizioni
 
@@ -58,11 +59,11 @@ Non devi: decompilare o fare reverse engineering dell'App salvo nella misura con
 
 ## 9. Servizi di terze parti
 
-L'App coinvolge i seguenti servizi di terze parti: il **fornitore LLM che configuri tu stesso** (BYOK), le GitHub Pages / GitHub dello sviluppatore (configurazione remota, testi legali e l'elenco facoltativo di app consigliate) e Hugging Face / hf-mirror (distribuzione di modelli vocali, di riconoscimento vocale, di embedding e di modelli linguistici locali per il dispositivo). Un **fornitore BYOK è scelto e configurato solo da te, e sei tu a decidere dove vengono inviati i tuoi contenuti**. I suoi termini, prezzi e sicurezza dipendono dal tuo rapporto con lui; non siamo responsabili dei suoi atti o omissioni. L'uso di tali servizi è regolato dai loro termini.
+L'App coinvolge i seguenti servizi di terze parti: il **fornitore LLM che configuri tu stesso** (BYOK), le GitHub Pages / GitHub dello sviluppatore (configurazione remota, testi legali e l'elenco facoltativo di app consigliate) e Hugging Face / hf-mirror (distribuzione di modelli vocali, di riconoscimento vocale, di embedding e di modelli linguistici locali per il dispositivo). Un **fornitore BYOK è scelto e configurato solo da te, e sei tu a decidere dove vengono inviati i tuoi contenuti**. I suoi termini, prezzi e sicurezza dipendono dal tuo rapporto con lui; non siamo responsabili dei suoi atti o omissioni. Se attivi la ricerca web facoltativa, la tua domanda viene inviata al motore di ricerca pubblico utilizzato nella tua regione (Google / Bing / DuckDuckGo). L'uso di tali servizi è regolato dai loro termini.
 
 ## 10. Disponibilità e modifiche
 
-Possiamo migliorare, modificare o interrompere funzioni e pubblicare aggiornamenti che cambiano il comportamento dell'App. Possiamo anche modificare questi Termini; se la modifica è sostanziale, te lo comunicheremo nell'App. Continuare a usare l'App dopo una modifica significa accettare i Termini revisionati.
+Possiamo migliorare, modificare o interrompere funzioni e pubblicare aggiornamenti che cambiano il comportamento dell'App. Possiamo anche modificare questi Termini; se la modifica è sostanziale, lo segnaleremo in questa pagina. Continuare a usare l'App dopo una modifica significa accettare i Termini revisionati.
 
 ## 11. Esclusione delle garanzie
 
