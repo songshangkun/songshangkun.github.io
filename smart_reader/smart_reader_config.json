@@ -100,7 +100,7 @@
     "cache_ttl_min": 15,
     "min_interval_ms": 1000,
     "query_max_chars": 200,
-    "_endpoints_comment": "优先 Google（基础 HTML 版）；timeout_ms 单独设短，不可达时尽快回退，且失败端点会冷却 5 分钟。cn 地区回退 Bing 中国站，default 回退 DuckDuckGo / Bing 国际站。",
+    "_endpoints_comment": "优先 Google（基础 HTML 版）；timeout_ms 单独设短，不可达时尽快回退，且失败端点会冷却 5 分钟。cn 地区回退 Bing 中国站，default 回退 Bing 国际站（大陆可达）后再退 DuckDuckGo。",
     "region": {
       "cn": {
         "endpoints": [
@@ -126,14 +126,14 @@
             "timeout_ms": 4000
           },
           {
-            "id": "ddg_html",
-            "url": "https://html.duckduckgo.com/html/?q={q}",
-            "parser": "ddg_html"
-          },
-          {
             "id": "bing_com",
             "url": "https://www.bing.com/search?q={q}",
             "parser": "bing_html"
+          },
+          {
+            "id": "ddg_html",
+            "url": "https://html.duckduckgo.com/html/?q={q}",
+            "parser": "ddg_html"
           }
         ]
       }

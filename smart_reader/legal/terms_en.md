@@ -40,7 +40,7 @@ The App can explain passages, translate, summarise and answer questions. These o
   - **On-device processing:** text extraction, OCR, full-text indexing and speech synthesis run locally with components and models on your device. **Your documents and images do not leave your device for these operations.**
   - **User-configured LLM endpoint (BYOK):** explanations, summaries, translations and Q&A are produced by sending the selected text to the **LLM address and key you enter yourself** in Settings → AI Service. The provider is chosen by you; we neither operate it nor can we read the address or key you configure, and we keep no copy of what you submit.
   - **On-device model (optional):** instead of a BYOK endpoint, you may download a small GGUF model and run it locally. In that mode the selected text is processed on your device and is not sent to any server.
-  - **Web search (optional):** Only when you switch it on is your question (truncated to 200 characters, never your documents) sent to a public search engine, solely to fetch external results. It is off by default and can be turned off at any time.
+  - **Web search (optional):** Only when you switch it on is your question (truncated to 200 characters; when the scope is a single document, its title is appended — never the document contents) sent to a public search engine, solely to fetch external results. It is off by default and can be turned off at any time.
 - When you use BYOK, **you are the party deciding where your content is sent**. The recipient's terms, pricing and security are governed by your own relationship with that provider; we are not a party to it and accept no responsibility for it.
 
 ## 6. Optional device features
