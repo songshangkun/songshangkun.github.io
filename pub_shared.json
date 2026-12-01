@@ -1,7 +1,7 @@
 {
   "promo_catalog": {
     "schemaVersion": 2,
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-01",
     "blocks": [
       {
         "type": "hero_banner",
@@ -171,6 +171,56 @@
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/34/4f/a2344fe8-5d0f-a2e9-75e4-ed6a1005e634/_U622a_U5c4f_2026-10-29_22.00.54_modify.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/a5/34/f4a534d8-f01c-eaa5-f665-b3d2cdb59dfc/_U622a_U5c4f_2026-10-29_22.02.40_modify.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/da/6c/71da6c1d-ad48-e634-4999-eba975979677/_U622a_U5c4f_2026-10-29_21.59.16_modify.png/750x1624bb.jpg"
+            ],
+            "pinned": false
+          },
+          {
+            "id": "tomeoai",
+            "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/aa/8e/8baa8ede-d082-8313-1b7a-59b17070d7d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+            "appStoreId": "6832218635",
+            "appStoreUrl": "https://apps.apple.com/us/app/tomeoai/id6832218635",
+            "name": {
+              "zh": "TomeoAI：AI 阅读",
+              "en": "TomeoAI: AI Reader",
+              "de": "TomeoAI: KI-Leser",
+              "fr": "TomeoAI : Lecteur IA",
+              "es": "TomeoAI: Lector IA",
+              "ja": "TomeoAI：AIリーダー",
+              "ko": "TomeoAI: AI 리더"
+            },
+            "tagline": {
+              "zh": "端侧 AI 精读、听书与笔记",
+              "en": "On-Device AI Reading & Listening",
+              "de": "KI-Lesefluss, lokal & privat",
+              "fr": "Lecture IA, écoute et notes",
+              "es": "Lectura IA, audio y notas",
+              "ja": "オンデバイスAIで精読・聴書",
+              "ko": "온디바이스 AI 독서·듣기"
+            },
+            "category": {
+              "zh": "教育",
+              "en": "Education",
+              "de": "Bildung",
+              "fr": "Éducation",
+              "es": "Educación",
+              "ja": "教育",
+              "ko": "교육"
+            },
+            "detail": {
+              "zh": "本地优先的 AI 阅读器：导入 EPUB 或 PDF，端侧模型做精读讲解、整书问答与翻译；支持 TTS 听书与句子级高亮、标注与笔记，一次买断、无订阅、无广告。",
+              "en": "Local-first AI reader: import EPUB or PDF and let on-device AI explain passages, answer questions about the whole book and translate; TTS listening with sentence-level highlighting, annotations and notes. One-time purchase, no subscription.",
+              "de": "Lokaler KI-Reader: EPUB oder PDF importieren, Passagen von KI auf dem Gerät erklären lassen, Fragen zum ganzen Buch stellen und übersetzen; TTS-Vorlesen mit Satz-Hervorhebung, Markierungen und Notizen. Einmalkauf statt Abo.",
+              "fr": "Lecteur IA local : importez un EPUB ou un PDF et laissez l'IA sur l'appareil expliquer les passages, répondre sur tout le livre et traduire ; lecture TTS avec surlignage phrase par phrase, annotations et notes. Achat unique, sans abonnement.",
+              "es": "Lector de IA local: importa EPUB o PDF y deja que la IA en el dispositivo explique pasajes, responda sobre todo el libro y traduzca; lectura TTS con resaltado frase a frase, subrayados y notas. Pago único, sin suscripción.",
+              "ja": "ローカル優先のAIリーダー。EPUBやPDFを読み込み、オンデバイスAIが本文を解説し、書籍全体への質問や翻訳も可能。TTSの聴書、文単位のハイライト、注釈とノートに対応。買い切りでサブスクなし。",
+              "ko": "로컬 우선 AI 리더. EPUB/PDF를 불러오면 온디바이스 AI가 본문을 해설하고, 책 전체에 질문하고 번역합니다. TTS 듣기, 문장 단위 하이라이트, 밑줄과 노트 지원. 1회 구매, 구독 없음."
+            },
+            "screenshots": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/50/77/cc50772d-b686-a04c-6e62-3e405d20111e/01-iPhone_18_Pro_Max_2026-11-26_at_16.56.56.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/3d/b1/1a3db1fa-e677-cc9e-7d23-f12ee261f79c/02-iPhone_18_Pro_Max_2026-11-26_at_18.35.30.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/cc/2d/82cc2dca-7ac5-a61d-af86-2fd279e09226/03-iPhone_18_Pro_Max_2026-11-26_at_19.04.55.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/22/2e/08222e1f-4764-bff1-21c1-ef84a744297c/04-iPhone_18_Pro_Max_2026-11-26_at_18.46.20.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/a3/f1/b0a3f165-2a14-5953-359e-a507c3ba64ee/05-iPhone_18_Pro_Max_2026-11-26_at_18.56.40.png/750x1624bb.jpg"
             ],
             "pinned": false
           }
