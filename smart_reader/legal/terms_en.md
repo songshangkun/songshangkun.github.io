@@ -8,13 +8,13 @@ title: Terms of Service
 
 ## 1. Agreement
 
-These Terms of Service ("Terms") are an agreement between you and **songshangkun** ("we", "us") concerning your use of RomeoAI (the "App"). By installing or using the App you accept these Terms. If you do not accept them, do not use the App.
+These Terms of Service ("Terms") are an agreement between you and **songshangkun** ("we", "us") concerning your use of TomeoAI (the "App"). By installing or using the App you accept these Terms. If you do not accept them, do not use the App.
 
 Questions: **13808875@qq.com**
 
 ## 2. What the App is
 
-RomeoAI is a **local-first** reading and study app. It helps you import documents (PDF, EPUB, Office, text and images), reflow and read them, search your library, annotate and summarise content, and listen to documents with on-device speech synthesis. It also supports optional voice input and note recordings, semantic retrieval (RAG), document chat, full-document summaries, AI quick actions and optional web search. AI features can run on an LLM endpoint you configure yourself or on a small model you download and run on your device.
+TomeoAI is a **local-first** reading and study app. It helps you import documents (PDF, EPUB, Office, text and images), reflow and read them, search your library, annotate and summarise content, and listen to documents with on-device speech synthesis. It also supports optional voice input and note recordings, semantic retrieval (RAG), document chat, full-document summaries, AI quick actions and optional web search. AI features can run on an LLM endpoint you configure yourself or on a small model you download and run on your device.
 
 Your reading library, imported files, notes, summaries and settings are stored on your device. We do not operate a user account system and do not hold a server-side copy of your reading data.
 
@@ -36,7 +36,7 @@ The App can explain passages, translate, summarise and answer questions. These o
 
 - AI output is a **suggestion**. You remain responsible for how you use it, and you should verify anything important against the source document or another source.
 - AI output is **not** professional, legal, medical or any other professional advice.
-- RomeoAI offers the following processing modes:
+- TomeoAI offers the following processing modes:
   - **On-device processing:** text extraction, OCR, full-text indexing and speech synthesis run locally with components and models on your device. **Your documents and images do not leave your device for these operations.**
   - **User-configured LLM endpoint (BYOK):** explanations, summaries, translations and Q&A are produced by sending the selected text to the **LLM address and key you enter yourself** in Settings → AI Service. The provider is chosen by you; we neither operate it nor can we read the address or key you configure, and we keep no copy of what you submit.
   - **On-device model (optional):** instead of a BYOK endpoint, you may download a small GGUF model and run it locally. In that mode the selected text is processed on your device and is not sent to any server.
@@ -45,7 +45,7 @@ The App can explain passages, translate, summarise and answer questions. These o
 
 ## 6. Optional device features
 
-File, document, microphone and camera access is optional. File access is used only when you import or open a document. The microphone is used only when you start voice input or attach a recording to a note; audio is transcribed **on your device** by the streaming speech-recognition model and is never uploaded. The camera is used only when you choose "Scan & Send" to read the QR code shown by another RomeoAI device; frames are processed **on your device** and never uploaded. The App does **not** request or use the photo library or location services. If you decline a permission, the feature that needs it will not work, but the rest of the App will. The local-network permission is requested only when you use a LAN LLM endpoint or "Scan & Send"; files are transferred directly between devices on the same local network and never through our servers.
+File, document, microphone and camera access is optional. File access is used only when you import or open a document. The microphone is used only when you start voice input or attach a recording to a note; audio is transcribed **on your device** by the streaming speech-recognition model and is never uploaded. The camera is used only when you choose "Scan & Send" to read the QR code shown by another TomeoAI device; frames are processed **on your device** and never uploaded. The App does **not** request or use the photo library or location services. If you decline a permission, the feature that needs it will not work, but the rest of the App will. The local-network permission is requested only when you use a LAN LLM endpoint or "Scan & Send"; files are transferred directly between devices on the same local network and never through our servers.
 
 ## 7. Price and purchases
 

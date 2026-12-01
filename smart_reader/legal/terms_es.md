@@ -8,13 +8,13 @@ title: Términos del servicio
 
 ## 1. Acuerdo
 
-Estos Términos del servicio (los «Términos») constituyen un acuerdo entre tú y **songshangkun** («nosotros») sobre el uso de RomeoAI (la «App»). Al instalar o usar la App aceptas estos Términos. Si no los aceptas, no uses la App.
+Estos Términos del servicio (los «Términos») constituyen un acuerdo entre tú y **songshangkun** («nosotros») sobre el uso de TomeoAI (la «App»). Al instalar o usar la App aceptas estos Términos. Si no los aceptas, no uses la App.
 
 Preguntas: **13808875@qq.com**
 
 ## 2. Qué es la App
 
-RomeoAI es una app de lectura y estudio que funciona **en local**. Te ayuda a importar documentos (PDF, EPUB, Office, texto e imágenes), reajustarlos y leerlos, buscar en tu biblioteca, anotar y resumir contenidos, y escuchar documentos con síntesis de voz en el dispositivo. También admite entrada de voz y grabaciones de notas opcionales, recuperación semántica (RAG), chat con documentos, resúmenes completos, acciones rápidas de IA y una búsqueda web opcional. Las funciones de IA pueden ejecutarse en un servidor LLM que configures tú mismo o en un modelo pequeño que descargues y ejecutes en tu dispositivo.
+TomeoAI es una app de lectura y estudio que funciona **en local**. Te ayuda a importar documentos (PDF, EPUB, Office, texto e imágenes), reajustarlos y leerlos, buscar en tu biblioteca, anotar y resumir contenidos, y escuchar documentos con síntesis de voz en el dispositivo. También admite entrada de voz y grabaciones de notas opcionales, recuperación semántica (RAG), chat con documentos, resúmenes completos, acciones rápidas de IA y una búsqueda web opcional. Las funciones de IA pueden ejecutarse en un servidor LLM que configures tú mismo o en un modelo pequeño que descargues y ejecutes en tu dispositivo.
 
 Tu biblioteca de lectura, los archivos importados, las notas, los resúmenes y los ajustes se guardan en tu dispositivo. No gestionamos cuentas de usuario ni conservamos en servidores una copia de tus datos de lectura.
 
@@ -36,7 +36,7 @@ La App puede explicar pasajes, traducir, resumir y responder preguntas. Estos re
 
 - Los resultados de IA son una **sugerencia**. Sigues siendo responsable de cómo los usas y deberías verificar lo importante con el documento original u otra fuente.
 - Los resultados de IA **no** son asesoramiento profesional, legal, médico ni de ningún otro tipo.
-- RomeoAI ofrece los siguientes tipos de procesamiento:
+- TomeoAI ofrece los siguientes tipos de procesamiento:
   - **Procesamiento en el dispositivo:** la extracción de texto, el OCR, la indexación de texto completo y la síntesis de voz se ejecutan localmente con componentes y modelos de tu dispositivo. **Tus documentos e imágenes no salen del dispositivo para estas operaciones.**
   - **Servidor LLM configurado por el usuario (BYOK):** las explicaciones, los resúmenes, las traducciones y las preguntas y respuestas se generan enviando el texto seleccionado a la **dirección y la clave del LLM que tú mismo introduces** en Ajustes → Servicio de IA. El proveedor lo eliges tú; no lo operamos, no podemos leer la dirección o la clave que configures y no conservamos copia de lo que envíes.
   - **Modelo local (opcional):** en lugar de un servidor BYOK, puedes descargar un modelo GGUF pequeño y ejecutarlo localmente. En ese modo, el texto seleccionado se procesa en tu dispositivo y no se envía a ningún servidor.
@@ -45,7 +45,7 @@ La App puede explicar pasajes, traducir, resumir y responder preguntas. Estos re
 
 ## 6. Funciones opcionales del dispositivo
 
-El acceso a archivos, documentos, micrófono y cámara es opcional. El acceso a archivos solo se usa al importar o abrir un documento. El micrófono solo se usa cuando inicias la entrada de voz o adjuntas una grabación a una nota; el audio se transcribe **en tu dispositivo** con el modelo de reconocimiento de voz en streaming y nunca se sube. La cámara solo se usa cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo RomeoAI; las imágenes se procesan **en tu dispositivo** y nunca se suben. La App **no** solicita ni utiliza la fototeca ni los servicios de ubicación. Si rechazas un permiso, la función que lo necesita no funcionará, pero el resto de la App sí. El permiso de red local solo se solicita cuando usas un servidor LLM en tu red local o «Escanear y enviar»; los archivos se transfieren directamente entre dispositivos de la misma red local y nunca a través de nuestros servidores.
+El acceso a archivos, documentos, micrófono y cámara es opcional. El acceso a archivos solo se usa al importar o abrir un documento. El micrófono solo se usa cuando inicias la entrada de voz o adjuntas una grabación a una nota; el audio se transcribe **en tu dispositivo** con el modelo de reconocimiento de voz en streaming y nunca se sube. La cámara solo se usa cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo TomeoAI; las imágenes se procesan **en tu dispositivo** y nunca se suben. La App **no** solicita ni utiliza la fototeca ni los servicios de ubicación. Si rechazas un permiso, la función que lo necesita no funcionará, pero el resto de la App sí. El permiso de red local solo se solicita cuando usas un servidor LLM en tu red local o «Escanear y enviar»; los archivos se transfieren directamente entre dispositivos de la misma red local y nunca a través de nuestros servidores.
 
 ## 7. Precio y compras
 

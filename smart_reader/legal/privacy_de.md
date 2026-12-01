@@ -8,7 +8,7 @@ title: Datenschutzerklärung
 
 ## 1. Wer wir sind
 
-RomeoAI (die „App") ist eine lokal arbeitende Lese- und Lern-App. Verantwortlicher für Ihre personenbezogenen Daten ist **songshangkun** („wir"), erreichbar unter **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
+TomeoAI (die „App") ist eine lokal arbeitende Lese- und Lern-App. Verantwortlicher für Ihre personenbezogenen Daten ist **songshangkun** („wir"), erreichbar unter **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
 
 Bei Fragen, Anfragen oder Beschwerden zum Datenschutz erreichen Sie uns unter **13808875@qq.com**.
 
@@ -18,7 +18,7 @@ Bei Fragen, Anfragen oder Beschwerden zum Datenschutz erreichen Sie uns unter **
 - Wir **verkaufen** Ihre personenbezogenen Daten **nicht** und nutzen sie **nicht** für verhaltensbezogene Werbung.
 - Diese Version der App **enthält kein Werbe-SDK und kein Analyse-SDK**. **Pro** ist ein einmaliges Freischalten über den **App Store**; **Apple** wickelt die Zahlung ab, und wir sehen Ihre Zahlungsdaten niemals.
 - Die **Websuche** ist optional und standardmäßig deaktiviert. Wenn Sie sie einschalten, wird nur die von Ihnen eingegebene Frage – niemals Ihre Dokumente – an eine öffentliche Suchmaschine gesendet, und die Ergebnisse sind stets als **externe Quelle (nicht überprüft)** gekennzeichnet.
-- Die App fordert die **Mikrofon-Berechtigung** an, ausschließlich für die optionale Spracheingabe und Notizaufnahmen, die **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert werden, sowie die **Kamera-Berechtigung**, die nur verwendet wird, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen. Audio und Kamerabilder werden niemals hochgeladen. Die Berechtigung für das lokale Netzwerk wird nur verwendet, um einen von Ihnen im lokalen Netzwerk konfigurierten LLM-Endpunkt zu erreichen und beim „Scannen & Senden“ Dateien direkt an ein anderes RomeoAI-Gerät im selben Netzwerk zu übertragen; Daten gehen nur an die von Ihnen gewählte Adresse oder das Gerät und werden niemals zu uns hochgeladen. Fotobibliothek- und Standort-Berechtigungen werden nicht angefordert. Dokumente und Bilder werden über die System-Dateiauswahl, „Von einem Link“ oder „Scannen & Senden“ importiert; die Texterkennung (OCR) läuft **vollständig auf Ihrem Gerät**.
+- Die App fordert die **Mikrofon-Berechtigung** an, ausschließlich für die optionale Spracheingabe und Notizaufnahmen, die **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert werden, sowie die **Kamera-Berechtigung**, die nur verwendet wird, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen TomeoAI-Geräts zu lesen. Audio und Kamerabilder werden niemals hochgeladen. Die Berechtigung für das lokale Netzwerk wird nur verwendet, um einen von Ihnen im lokalen Netzwerk konfigurierten LLM-Endpunkt zu erreichen und beim „Scannen & Senden“ Dateien direkt an ein anderes TomeoAI-Gerät im selben Netzwerk zu übertragen; Daten gehen nur an die von Ihnen gewählte Adresse oder das Gerät und werden niemals zu uns hochgeladen. Fotobibliothek- und Standort-Berechtigungen werden nicht angefordert. Dokumente und Bilder werden über die System-Dateiauswahl, „Von einem Link“ oder „Scannen & Senden“ importiert; die Texterkennung (OCR) läuft **vollständig auf Ihrem Gerät**.
 - KI-Funktionen laufen entweder auf einem **LLM-Endpunkt, den Sie selbst konfigurieren**, oder mit einem **auf Ihr Gerät heruntergeladenen lokalen Modell** – siehe Abschnitt 4.
 
 ## 3. Welche Informationen wir verarbeiten
@@ -43,7 +43,7 @@ Wir halten keine serverseitige Kopie der oben genannten Daten und können sie ni
 ### 3.2 Informationen, die nur bei Nutzung bestimmter Funktionen verarbeitet werden
 
 - **Dateien / Dokumente (optional).** Beim Import eines Dokuments oder Bildes liest die App nur die Dateien, die Sie über die System-Dateiauswahl, „Von einem Link“ oder „Scannen & Senden“ auswählen. Nichts wird auf einen von uns betriebenen Server hochgeladen.
-- **Übertragung im lokalen Netzwerk (optional).** Wenn Sie „Scannen & Senden“ wählen, überträgt die App Dateien direkt zu oder von einem anderen RomeoAI-Gerät im selben lokalen Netzwerk; Dateien laufen nicht über unsere Server. Sie können die Berechtigung für das lokale Netzwerk ablehnen und stattdessen die Dateiauswahl oder andere Importwege nutzen.
+- **Übertragung im lokalen Netzwerk (optional).** Wenn Sie „Scannen & Senden“ wählen, überträgt die App Dateien direkt zu oder von einem anderen TomeoAI-Gerät im selben lokalen Netzwerk; Dateien laufen nicht über unsere Server. Sie können die Berechtigung für das lokale Netzwerk ablehnen und stattdessen die Dateiauswahl oder andere Importwege nutzen.
 - **Texterkennung auf dem Gerät (OCR).** Bilder und gescannte PDF-Seiten werden lokal durch die ML-Kit-Texterkennung auf dem Gerät erkannt. Bilder verlassen Ihr Gerät nie.
 - **Sprachsynthese auf dem Gerät (TTS).** Dokumente werden von Sprachmodellen vorgelesen, die Sie herunterladen und lokal ausführen. Text wird nirgendwohin gesendet.
 - **Spracheingabe und Notizaufnahmen (optional).** Wenn Sie Text diktieren oder eine Aufnahme an eine Notiz anhängen, nutzt die App das Mikrofon und ein Streaming-Spracherkennungsmodell, das **vollständig auf Ihrem Gerät** läuft. Audio wird lokal in Text umgewandelt und nicht hochgeladen. Sie können die Mikrofon-Berechtigung ablehnen; Lesen, KI und andere Funktionen bleiben verfügbar.

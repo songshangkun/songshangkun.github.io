@@ -1,5 +1,5 @@
 {
-  "_comment": "RomeoAI 远程配置层（GitHub Pages）。本文件把【App 支持远程覆盖的全部配置键】按段列全，数值默认与 assets/config/app_config.json 的打包层完全一致，直接改数值即可生效（App 下次启动或定时同步后；远程层优先级最高，缺键自动回退本地打包值）。\n\n【列表是整体替换，不是合并】tts.models / asr.models / llm.models / llm.presets / rag.on_device_files / parser.allowed_formats / reader.url_allowlist 必须全量下发，少写一项就等于从 App 里删掉那一项；增删模型请整段复制后改。\n\n【不在本文件的段】remote_config（自举开关 / URL / 间隔，恒取本地层，防止远程决定是否用远程）、app（仅本地读 min_supported_schema 做兼容判定）。这两段改了远程也不生效，需改本地打包配置。\n\n【注释约定】所有 _comment / _xxx_comment 键仅为人类可读说明，App 完全忽略；可随意增删。schema_version 保持 >= 本地 app.min_supported_schema（当前 1），否则整份远程配置被软失效回退本地。\n\n【段内覆盖粒度】除列表外，段内按 key 逐项覆盖：只想改一个值就只留那一个键，其余删掉即回退本地值。",
+  "_comment": "TomeoAI 远程配置层（GitHub Pages）。本文件把【App 支持远程覆盖的全部配置键】按段列全，数值默认与 assets/config/app_config.json 的打包层完全一致，直接改数值即可生效（App 下次启动或定时同步后；远程层优先级最高，缺键自动回退本地打包值）。\n\n【列表是整体替换，不是合并】tts.models / asr.models / llm.models / llm.presets / rag.on_device_files / parser.allowed_formats / reader.url_allowlist 必须全量下发，少写一项就等于从 App 里删掉那一项；增删模型请整段复制后改。\n\n【不在本文件的段】remote_config（自举开关 / URL / 间隔，恒取本地层，防止远程决定是否用远程）、app（仅本地读 min_supported_schema 做兼容判定）。这两段改了远程也不生效，需改本地打包配置。\n\n【注释约定】所有 _comment / _xxx_comment 键仅为人类可读说明，App 完全忽略；可随意增删。schema_version 保持 >= 本地 app.min_supported_schema（当前 1），否则整份远程配置被软失效回退本地。\n\n【段内覆盖粒度】除列表外，段内按 key 逐项覆盖：只想改一个值就只留那一个键，其余删掉即回退本地值。",
   "schema_version": 1,
   "feedback": {
     "_comment": "用户反馈邮箱。远程配置中心下发 feedback.email 即整体替换本值（无需发版）；缺失 / 空串回落 app_constants.kDefaultFeedbackEmail。只用于打开本机邮件客户端撰写反馈草稿：App 不持有 SMTP、不自动发送、不上传日志，用户点「发送」后邮件才离开设备（Apple 5.1.1 合规口径）。",
@@ -1945,14 +1945,14 @@
         "id": "pro_lifetime_smr",
         "type": "oneTime",
         "title": {
-          "zh": "RomeoAI Pro（永久）",
-          "en": "RomeoAI Pro (Lifetime)",
-          "fr": "RomeoAI Pro (à vie)",
-          "de": "RomeoAI Pro (Dauerhaft)",
-          "es": "RomeoAI Pro (de por vida)",
-          "it": "RomeoAI Pro (a vita)",
-          "ja": "RomeoAI Pro（永久）",
-          "ko": "RomeoAI Pro (평생)"
+          "zh": "TomeoAI Pro（永久）",
+          "en": "TomeoAI Pro (Lifetime)",
+          "fr": "TomeoAI Pro (à vie)",
+          "de": "TomeoAI Pro (Dauerhaft)",
+          "es": "TomeoAI Pro (de por vida)",
+          "it": "TomeoAI Pro (a vita)",
+          "ja": "TomeoAI Pro（永久）",
+          "ko": "TomeoAI Pro (평생)"
         },
         "grants": [
           "pro"

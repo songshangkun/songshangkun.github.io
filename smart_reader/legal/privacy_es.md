@@ -8,7 +8,7 @@ title: Política de privacidad
 
 ## 1. Quiénes somos
 
-RomeoAI (la «App») es una aplicación de lectura y estudio que funciona en local. El responsable del tratamiento de tus datos personales es **songshangkun** («nosotros»), con dirección de contacto: **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
+TomeoAI (la «App») es una aplicación de lectura y estudio que funciona en local. El responsable del tratamiento de tus datos personales es **songshangkun** («nosotros»), con dirección de contacto: **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
 
 Para cualquier pregunta, solicitud o reclamación sobre privacidad, escríbenos a **13808875@qq.com**.
 
@@ -18,7 +18,7 @@ Para cualquier pregunta, solicitud o reclamación sobre privacidad, escríbenos 
 - **No vendemos** tus datos personales y **no** los usamos para publicidad conductual.
 - Esta versión de la App **no incluye SDK de publicidad ni de analítica**. **Pro** es un desbloqueo único que se compra a través del **App Store**; **Apple** procesa el pago y nosotros nunca vemos los datos de tu pago.
 - La **búsqueda web** es opcional y está desactivada por defecto. Cuando la activas, solo la pregunta que escribiste —nunca tus documentos— se envía a un motor de búsqueda público, y los resultados siempre se etiquetan como **fuente externa (no verificada)**.
-- La App solicita el **permiso de micrófono**, usado exclusivamente para la entrada de voz opcional y las grabaciones de notas, que se transcriben **en tu dispositivo** con el modelo de reconocimiento de voz en streaming, y el **permiso de cámara**, usado solo cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo RomeoAI. El audio y las imágenes de la cámara nunca se suben. El permiso de red local se usa solo para acceder a un servidor LLM que hayas configurado en tu red local y, con «Escanear y enviar», para transferir archivos directamente a otro dispositivo RomeoAI de la misma red; los datos solo van a la dirección o al dispositivo que elijas y nunca se nos suben. No se solicitan permisos de fototeca ni ubicación. Los documentos e imágenes se importan mediante el selector de archivos del sistema, «Desde un enlace» o «Escanear y enviar», y el OCR se ejecuta **íntegramente en tu dispositivo**.
+- La App solicita el **permiso de micrófono**, usado exclusivamente para la entrada de voz opcional y las grabaciones de notas, que se transcriben **en tu dispositivo** con el modelo de reconocimiento de voz en streaming, y el **permiso de cámara**, usado solo cuando eliges «Escanear y enviar» para leer el código QR que muestra otro dispositivo TomeoAI. El audio y las imágenes de la cámara nunca se suben. El permiso de red local se usa solo para acceder a un servidor LLM que hayas configurado en tu red local y, con «Escanear y enviar», para transferir archivos directamente a otro dispositivo TomeoAI de la misma red; los datos solo van a la dirección o al dispositivo que elijas y nunca se nos suben. No se solicitan permisos de fototeca ni ubicación. Los documentos e imágenes se importan mediante el selector de archivos del sistema, «Desde un enlace» o «Escanear y enviar», y el OCR se ejecuta **íntegramente en tu dispositivo**.
 - Las funciones de IA se ejecutan en un **servidor LLM que tú mismo configuras** o con un **modelo local que descargas en tu dispositivo**; consulta la sección 4.
 
 ## 3. Información que tratamos
@@ -43,7 +43,7 @@ No conservamos ninguna copia de lo anterior en servidores y no podemos recuperar
 ### 3.2 Información tratada solo al usar una función concreta
 
 - **Archivos / Documentos (opcional).** Al importar un documento o una imagen, la App lee únicamente los archivos que eliges en el selector del sistema, «Desde un enlace» o «Escanear y enviar». Nada se sube a un servidor nuestro.
-- **Transferencia en red local (opcional).** Cuando eliges «Escanear y enviar», la App transfiere archivos directamente hacia o desde otro dispositivo RomeoAI de la misma red local; los archivos no pasan por nuestros servidores. Puedes rechazar el permiso de red local y usar el selector de archivos u otros métodos de importación.
+- **Transferencia en red local (opcional).** Cuando eliges «Escanear y enviar», la App transfiere archivos directamente hacia o desde otro dispositivo TomeoAI de la misma red local; los archivos no pasan por nuestros servidores. Puedes rechazar el permiso de red local y usar el selector de archivos u otros métodos de importación.
 - **Reconocimiento de texto en el dispositivo (OCR).** Las imágenes y las páginas escaneadas de PDF se reconocen localmente con el componente de reconocimiento de texto de ML Kit en el dispositivo. Las imágenes nunca salen de tu dispositivo.
 - **Síntesis de voz en el dispositivo (TTS).** Los documentos se leen con modelos de voz que descargas y ejecutas localmente. El texto no se envía a ninguna parte.
 - **Entrada de voz y grabaciones de notas (opcional).** Cuando dictas texto o adjuntas una grabación a una nota, la App usa el micrófono y un modelo de reconocimiento de voz en streaming que se ejecuta **íntegramente en tu dispositivo**. El audio se convierte en texto localmente y no se sube. Puedes rechazar el permiso de micrófono; la lectura, la IA y las demás funciones siguen funcionando.

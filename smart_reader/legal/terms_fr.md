@@ -8,13 +8,13 @@ title: Conditions d'utilisation
 
 ## 1. Accord
 
-Les présentes Conditions d'utilisation (les « Conditions ») constituent un accord entre vous et **songshangkun** (« nous ») concernant votre utilisation de RomeoAI (l'« Application »). En installant ou en utilisant l'Application, vous acceptez ces Conditions. Si vous ne les acceptez pas, n'utilisez pas l'Application.
+Les présentes Conditions d'utilisation (les « Conditions ») constituent un accord entre vous et **songshangkun** (« nous ») concernant votre utilisation de TomeoAI (l'« Application »). En installant ou en utilisant l'Application, vous acceptez ces Conditions. Si vous ne les acceptez pas, n'utilisez pas l'Application.
 
 Questions : **13808875@qq.com**
 
 ## 2. Ce qu'est l'Application
 
-RomeoAI est une application de lecture et d'étude qui fonctionne **en local**. Elle vous aide à importer des documents (PDF, EPUB, Office, texte et images), à les remettre en page et à les lire, à rechercher dans votre bibliothèque, à annoter et résumer des contenus, et à écouter vos documents grâce à la synthèse vocale exécutée sur l'appareil. Elle prend aussi en charge la saisie vocale et les enregistrements de notes facultatifs, la recherche sémantique (RAG), la discussion avec les documents, les résumés complets, les actions rapides d'IA et une recherche web facultative. Les fonctions d'IA peuvent s'exécuter sur un point de terminaison LLM que vous configurez vous-même ou sur un petit modèle que vous téléchargez et exécutez sur votre appareil.
+TomeoAI est une application de lecture et d'étude qui fonctionne **en local**. Elle vous aide à importer des documents (PDF, EPUB, Office, texte et images), à les remettre en page et à les lire, à rechercher dans votre bibliothèque, à annoter et résumer des contenus, et à écouter vos documents grâce à la synthèse vocale exécutée sur l'appareil. Elle prend aussi en charge la saisie vocale et les enregistrements de notes facultatifs, la recherche sémantique (RAG), la discussion avec les documents, les résumés complets, les actions rapides d'IA et une recherche web facultative. Les fonctions d'IA peuvent s'exécuter sur un point de terminaison LLM que vous configurez vous-même ou sur un petit modèle que vous téléchargez et exécutez sur votre appareil.
 
 Votre bibliothèque de lecture, les fichiers importés, les notes, les résumés et les réglages sont stockés sur votre appareil. Nous n'exploitons aucun système de compte utilisateur et ne conservons aucune copie serveur de vos données de lecture.
 
@@ -36,7 +36,7 @@ L'Application peut expliquer des passages, traduire, résumer et répondre à de
 
 - Les résultats d'IA sont des **suggestions**. Vous restez responsable de leur utilisation et devez vérifier tout élément important à l'aide du document source ou d'une autre source.
 - Les résultats d'IA **ne constituent pas** un conseil professionnel, juridique, médical ou autre.
-- RomeoAI propose les modes de traitement suivants :
+- TomeoAI propose les modes de traitement suivants :
   - **Traitement sur l'appareil :** l'extraction de texte, l'OCR, l'indexation plein texte et la synthèse vocale s'exécutent localement avec des composants et des modèles présents sur votre appareil. **Vos documents et images ne quittent pas votre appareil pour ces opérations.**
   - **Point de terminaison LLM configuré par l'utilisateur (BYOK) :** les explications, résumés, traductions et questions-réponses sont produits en envoyant le texte sélectionné à l'**adresse et à la clé LLM que vous saisissez vous-même** dans Réglages → Service d'IA. Le fournisseur est choisi par vous ; nous ne l'exploitons pas, nous ne pouvons pas lire l'adresse ou la clé que vous configurez et nous ne conservons aucune copie de ce que vous soumettez.
   - **Modèle local (facultatif) :** au lieu d'un point de terminaison BYOK, vous pouvez télécharger un petit modèle GGUF et l'exécuter localement. Dans ce mode, le texte sélectionné est traité sur votre appareil et n'est envoyé à aucun serveur.
@@ -45,7 +45,7 @@ L'Application peut expliquer des passages, traduire, résumer et répondre à de
 
 ## 6. Fonctions facultatives de l'appareil
 
-L'accès aux fichiers, aux documents, au microphone et à l'appareil photo est facultatif. L'accès aux fichiers n'est utilisé que lorsque vous importez ou ouvrez un document. Le microphone n'est utilisé que lorsque vous démarrez la saisie vocale ou joignez un enregistrement à une note ; l'audio est transcrit **sur votre appareil** par le modèle de reconnaissance vocale en streaming et n'est jamais téléversé. L'appareil photo n'est utilisé que lorsque vous choisissez « Scanner et envoyer » pour lire le code QR affiché par un autre appareil RomeoAI ; les images sont traitées **sur votre appareil** et ne sont jamais téléversées. L'Application **ne demande pas et n'utilise pas** la photothèque ni les services de localisation. Si vous refusez une autorisation, la fonction concernée ne fonctionnera pas, mais le reste de l'Application continuera de fonctionner. L'autorisation de réseau local n'est demandée que lorsque vous utilisez un point de terminaison LLM sur votre réseau local ou « Scanner et envoyer » ; les fichiers sont transférés directement entre appareils du même réseau local et jamais via nos serveurs.
+L'accès aux fichiers, aux documents, au microphone et à l'appareil photo est facultatif. L'accès aux fichiers n'est utilisé que lorsque vous importez ou ouvrez un document. Le microphone n'est utilisé que lorsque vous démarrez la saisie vocale ou joignez un enregistrement à une note ; l'audio est transcrit **sur votre appareil** par le modèle de reconnaissance vocale en streaming et n'est jamais téléversé. L'appareil photo n'est utilisé que lorsque vous choisissez « Scanner et envoyer » pour lire le code QR affiché par un autre appareil TomeoAI ; les images sont traitées **sur votre appareil** et ne sont jamais téléversées. L'Application **ne demande pas et n'utilise pas** la photothèque ni les services de localisation. Si vous refusez une autorisation, la fonction concernée ne fonctionnera pas, mais le reste de l'Application continuera de fonctionner. L'autorisation de réseau local n'est demandée que lorsque vous utilisez un point de terminaison LLM sur votre réseau local ou « Scanner et envoyer » ; les fichiers sont transférés directement entre appareils du même réseau local et jamais via nos serveurs.
 
 ## 7. Prix et achats
 

@@ -8,7 +8,7 @@ title: Privacy Policy
 
 ## 1. Who we are
 
-RomeoAI (the "App") is a local-first reading and study app. The data controller responsible for your personal information is **songshangkun** ("we", "us", "our"), reachable at **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
+TomeoAI (the "App") is a local-first reading and study app. The data controller responsible for your personal information is **songshangkun** ("we", "us", "our"), reachable at **中国河南省郑州市高新区科学大道银屏路正弘高新数码港熙园**.
 
 For any privacy question, request or complaint, contact us at **13808875@qq.com**.
 
@@ -18,7 +18,7 @@ For any privacy question, request or complaint, contact us at **13808875@qq.com*
 - We **do not sell** your personal information and **do not** use it for behavioural advertising.
 - This version of the App **contains no advertising SDK and no analytics SDK**. **Pro** is a one-time unlock purchased through the **App Store**; **Apple** processes the payment and we never see your payment details.
 - **Web search** is optional and off by default. When you switch it on, only the question you typed — never your documents — is sent to a public search engine, and the results are always labelled **external source (unverified)**.
-- The App requests the **microphone permission**, used solely for optional voice input and note recordings that are transcribed **on your device** by the streaming speech-recognition model, and the **camera permission**, used only when you choose "Scan & Send" to read the QR code shown by another RomeoAI device. Audio and camera frames are never uploaded. The local-network permission is used only to reach an LLM endpoint you configured on your local network, and to transfer files directly to another RomeoAI device on the same network when you use "Scan & Send"; data goes only to the address or device you choose and is never uploaded to us. Photo-library and location permissions are not requested. Documents and images are imported through the system file picker, From Link or Scan & Send; OCR runs **entirely on your device**.
+- The App requests the **microphone permission**, used solely for optional voice input and note recordings that are transcribed **on your device** by the streaming speech-recognition model, and the **camera permission**, used only when you choose "Scan & Send" to read the QR code shown by another TomeoAI device. Audio and camera frames are never uploaded. The local-network permission is used only to reach an LLM endpoint you configured on your local network, and to transfer files directly to another TomeoAI device on the same network when you use "Scan & Send"; data goes only to the address or device you choose and is never uploaded to us. Photo-library and location permissions are not requested. Documents and images are imported through the system file picker, From Link or Scan & Send; OCR runs **entirely on your device**.
 - AI features run either on an **LLM endpoint you configure yourself** or with an **on-device model you download to your device** — see section 4.
 
 ## 3. Information we handle
@@ -43,7 +43,7 @@ We hold no server-side copy of the above and cannot restore it for you. Please k
 ### 3.2 Information handled only when you use a specific feature
 
 - **Files / Documents (optional).** When you import a document or an image, the App reads only the files you choose (system file picker, From Link or Scan & Send). Nothing is uploaded to a server we operate.
-- **Local-network transfer (optional).** When you choose "Scan & Send", the App transfers files directly to or from another RomeoAI device on the same local network; files do not pass through our servers. You can decline the local-network permission and use the file picker or other import methods instead.
+- **Local-network transfer (optional).** When you choose "Scan & Send", the App transfers files directly to or from another TomeoAI device on the same local network; files do not pass through our servers. You can decline the local-network permission and use the file picker or other import methods instead.
 - **On-device text recognition (OCR).** Images and scanned PDF pages are recognised locally by the on-device ML Kit text-recognition component. Images never leave your device.
 - **On-device speech synthesis (TTS).** Documents are read aloud by speech models you download and run locally. Text is not sent anywhere.
 - **Voice input and note recordings (optional).** When you dictate text or attach a recording to a note, the App uses the microphone and a streaming speech-recognition model that runs **entirely on your device**. Audio is converted to text locally and is not uploaded. You may decline the microphone permission; reading, AI and other features keep working.

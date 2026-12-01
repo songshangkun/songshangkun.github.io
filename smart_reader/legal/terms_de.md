@@ -8,13 +8,13 @@ title: Nutzungsbedingungen
 
 ## 1. Vereinbarung
 
-Diese Nutzungsbedingungen („Bedingungen") sind eine Vereinbarung zwischen Ihnen und **songshangkun** („wir") über die Nutzung von RomeoAI (die „App"). Mit der Installation oder Nutzung der App akzeptieren Sie diese Bedingungen. Wenn Sie sie nicht akzeptieren, nutzen Sie die App bitte nicht.
+Diese Nutzungsbedingungen („Bedingungen") sind eine Vereinbarung zwischen Ihnen und **songshangkun** („wir") über die Nutzung von TomeoAI (die „App"). Mit der Installation oder Nutzung der App akzeptieren Sie diese Bedingungen. Wenn Sie sie nicht akzeptieren, nutzen Sie die App bitte nicht.
 
 Fragen: **13808875@qq.com**
 
 ## 2. Was die App ist
 
-RomeoAI ist eine **lokal arbeitende** Lese- und Lern-App. Sie hilft Ihnen, Dokumente (PDF, EPUB, Office, Text und Bilder) zu importieren, neu umzubrechen und zu lesen, Ihre Bibliothek zu durchsuchen, Inhalte zu kommentieren und zusammenzufassen sowie Dokumente mit auf dem Gerät laufender Sprachsynthese vorlesen zu lassen. Sie unterstützt zudem optionale Spracheingabe und Notizaufnahmen, semantische Suche (RAG), Dokument-Chat, Volltext-Zusammenfassungen, KI-Schnellaktionen und eine optionale Websuche. KI-Funktionen können auf einem von Ihnen konfigurierten LLM-Endpunkt oder auf einem kleinen, auf Ihr Gerät heruntergeladenen Modell laufen.
+TomeoAI ist eine **lokal arbeitende** Lese- und Lern-App. Sie hilft Ihnen, Dokumente (PDF, EPUB, Office, Text und Bilder) zu importieren, neu umzubrechen und zu lesen, Ihre Bibliothek zu durchsuchen, Inhalte zu kommentieren und zusammenzufassen sowie Dokumente mit auf dem Gerät laufender Sprachsynthese vorlesen zu lassen. Sie unterstützt zudem optionale Spracheingabe und Notizaufnahmen, semantische Suche (RAG), Dokument-Chat, Volltext-Zusammenfassungen, KI-Schnellaktionen und eine optionale Websuche. KI-Funktionen können auf einem von Ihnen konfigurierten LLM-Endpunkt oder auf einem kleinen, auf Ihr Gerät heruntergeladenen Modell laufen.
 
 Ihre Lesebibliothek, importierten Dateien, Notizen, Zusammenfassungen und Einstellungen werden auf Ihrem Gerät gespeichert. Wir betreiben kein Benutzerkonto-System und halten keine serverseitige Kopie Ihrer Lesedaten.
 
@@ -36,7 +36,7 @@ Die App kann Passagen erklären, übersetzen, zusammenfassen und Fragen beantwor
 
 - KI-Ergebnisse sind **Vorschläge**. Sie bleiben dafür verantwortlich, wie Sie sie verwenden, und sollten Wichtiges anhand des Quelldokuments oder einer anderen Quelle prüfen.
 - KI-Ergebnisse sind **keine** professionelle, rechtliche, medizinische oder sonstige fachliche Beratung.
-- RomeoAI bietet folgende Verarbeitungsarten:
+- TomeoAI bietet folgende Verarbeitungsarten:
   - **Verarbeitung auf dem Gerät:** Textextraktion, OCR, Volltextindexierung und Sprachsynthese laufen lokal mit Komponenten und Modellen auf Ihrem Gerät. **Ihre Dokumente und Bilder verlassen für diese Vorgänge Ihr Gerät nicht.**
   - **Vom Nutzer konfigurierter LLM-Endpunkt (BYOK):** Erklärungen, Zusammenfassungen, Übersetzungen und Fragen & Antworten entstehen durch Senden des ausgewählten Textes an die **LLM-Adresse und den Schlüssel, die Sie selbst** unter Einstellungen → KI-Dienst **eingeben**. Der Anbieter wird von Ihnen gewählt; wir betreiben ihn nicht, können die konfigurierte Adresse oder den Schlüssel nicht lesen und bewahren keine Kopie Ihrer Übermittlung auf.
   - **Lokales Modell (optional):** Statt eines BYOK-Endpunkts können Sie ein kleines GGUF-Modell herunterladen und lokal ausführen. In diesem Modus wird der ausgewählte Text auf Ihrem Gerät verarbeitet und nicht an einen Server gesendet.
@@ -45,7 +45,7 @@ Die App kann Passagen erklären, übersetzen, zusammenfassen und Fragen beantwor
 
 ## 6. Optionale Gerätefunktionen
 
-Der Zugriff auf Dateien, Dokumente, das Mikrofon und die Kamera ist optional. Dateizugriff wird nur beim Importieren oder Öffnen eines Dokuments verwendet. Das Mikrofon wird nur verwendet, wenn Sie die Spracheingabe starten oder eine Aufnahme an eine Notiz anhängen; Audio wird **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert und niemals hochgeladen. Die Kamera wird nur verwendet, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen RomeoAI-Geräts zu lesen; Kamerabilder werden **auf Ihrem Gerät** verarbeitet und niemals hochgeladen. Die App fordert **keine** Berechtigung für Fotobibliothek oder Standort an und nutzt diese nicht. Wenn Sie eine Berechtigung ablehnen, funktioniert die entsprechende Funktion nicht, der Rest der App jedoch weiterhin. Die Berechtigung für das lokale Netzwerk wird nur angefordert, wenn Sie einen LLM-Endpunkt im LAN oder „Scannen & Senden“ verwenden; Dateien werden direkt zwischen Geräten im selben lokalen Netzwerk übertragen und niemals über unsere Server.
+Der Zugriff auf Dateien, Dokumente, das Mikrofon und die Kamera ist optional. Dateizugriff wird nur beim Importieren oder Öffnen eines Dokuments verwendet. Das Mikrofon wird nur verwendet, wenn Sie die Spracheingabe starten oder eine Aufnahme an eine Notiz anhängen; Audio wird **auf Ihrem Gerät** durch das Streaming-Spracherkennungsmodell transkribiert und niemals hochgeladen. Die Kamera wird nur verwendet, wenn Sie „Scannen & Senden“ wählen, um den QR-Code eines anderen TomeoAI-Geräts zu lesen; Kamerabilder werden **auf Ihrem Gerät** verarbeitet und niemals hochgeladen. Die App fordert **keine** Berechtigung für Fotobibliothek oder Standort an und nutzt diese nicht. Wenn Sie eine Berechtigung ablehnen, funktioniert die entsprechende Funktion nicht, der Rest der App jedoch weiterhin. Die Berechtigung für das lokale Netzwerk wird nur angefordert, wenn Sie einen LLM-Endpunkt im LAN oder „Scannen & Senden“ verwenden; Dateien werden direkt zwischen Geräten im selben lokalen Netzwerk übertragen und niemals über unsere Server.
 
 ## 7. Preis und Käufe
 
