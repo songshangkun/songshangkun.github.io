@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "guest",
+      "title": {
+        "en": "Guest Plates",
+        "zh": "客座图集",
+        "fr": "Invités",
+        "ja": "ゲスト"
+      },
+      "accent": "#7FA9CF"
+    }
+  ],
+  "images": [
+    {
+      "id": "guest_snow_owl",
+      "category": "guest",
+      "title": {
+        "en": "Guest Snow Owl",
+        "zh": "客座雪鸮",
+        "fr": "Hibou des neiges invité",
+        "ja": "ゲストの雪梟"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_snow_owl.jpg",
+      "md5": "3a6bc76678983c7091c8d0ecef870a9b",
+      "pro": false
+    }
+  ]
+}
