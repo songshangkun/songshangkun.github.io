@@ -1,5 +1,8 @@
 {
   "version": 1,
+  "features": {
+    "slidingAutoRestorePerDay": 3
+  },
   "categories": [
     {
       "id": "guest",

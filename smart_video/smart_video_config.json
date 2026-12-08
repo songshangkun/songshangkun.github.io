@@ -1,12 +1,25 @@
 {
-  "_comment": "smart_video 配置（内置兜底版，随包打进 assets/config/app_config.json）。与远程 config.json **同构**：启动后定期从 GitHub Pages 拉取远程版本，落盘到独立远程文件；读取时三层合并（打包 assets → 远程文件 → 本地开发覆盖），远程同 key 覆盖本地，远程未写的 key 原样保留（即本文件是兜底）。本文件只放「不发版即可调整」的字段：ASR 模型注册表 + LLM 服务预设。",
+  "_comment": "smart_video 配置（内置兜底版，随包打进 assets/config/app_config.json）。与远程 config.json **同构**：启动后定期从 GitHub Pages 拉取远程版本，落盘到独立远程文件；读取时三层合并（打包 assets → 远程文件 → 本地开发覆盖），远程同 key 覆盖本地，远程未写的 key 原样保留（即本文件是兜底）。本文件只放「不发版即可调整」的字段：ASR/TTS 模型注册表、LLM 服务预设、离线词典下载地址、内存阈值、免费额度、诊断开关。\n\n🔴 **要改下载地址就看两处**：① 模型文件 → `asr.models[].url` 与 `tts.models[].url`（每个模型各自带 `url_by_region` + `fallback_urls`）；② 离线词典 → 本文件的 `lexicon` 段（见该段 `_comment`）。两处都是「境外用 HuggingFace 原址、中国大陆用 hf-mirror 镜像、失败自动切下一个」的同一套口径。",
   "schema_version": 1,
-  "_note_schema_version": "配置结构版本。App 读到比自身支持更高的版本时**忽略整份远程配置**（而不是硬解析未知的段），保证老版本 App 不会被新配置搞崩。将来加新段（如 tts / ocr）时递增此值。",
+  "_note_schema_version": "配置结构版本。App 读到比自身支持更高的版本时**忽略整份远程配置**（而不是硬解析未知的段），保证老版本 App 不会被新配置搞崩。将来加新段（如 tts / ocr）时递增此值。⚠️ **例外：纯增量段不必递增** —— 若新段对老版本 App 是无害的（老版本根本不读它、既有行为一字不变），递增反而有害：老版本会因版本过高而**整份丢弃远程配置**，连 ASR/TTS 模型更新一起丢掉。`lexicon` 段就是这种纯增量段，故 `schema_version` 保持 1。",
   "remote_config": {
     "_comment": "远程配置中心。enabled=false 时 App 完全读本文件（开发期默认）。url 指向 GitHub Pages 仓库 /smart_video/ 下的那份（推送后生效取决于 CDN 收敛，通常 ≤10 分钟；仓库根的 _headers 对 GitHub Pages 不生效，别按 1 分钟预期）。interval_minutes=60：App 启动固定拉一次（force，不受此限），之后每 60 分钟至多再拉一次；断网/出错一律保留本地落盘或本文件兜底。⚠️ 远程地址本身不能靠远程下发——它必须写在本文件里，这就是为什么这段只由内置兜底提供。",
     "enabled": true,
     "url": "https://songshangkun.github.io/smart_video/smart_video_config.json",
     "interval_minutes": 60
+  },
+  "lexicon": {
+    "_comment": "离线词典（预置多语词库）的下载地址。**这段只管一件事：56 个 .db 从哪儿下**（7 个核心库 lexicon_core*.db + 49 个扩展包 lexicon_<词条语>_<释义语>.db，合计 1.4 GB，不随包、按需下载）。App 不在这里逐文件列地址，而是用 base_url + 文件名拼（文件名由随包的 manifest*.json 给出，不能改），所以换 CDN 只需改一个 base_url。\n\n🔴 **本段是「整段覆盖」而不是逐字段合并**：远程这份一旦存在，就会把 App 内置的那份整个换掉——下面 4 个业务字段必须**全部写全**，漏写哪个，哪个就回默认值（典型事故：漏写 base_url_by_region → 大陆用户失去镜像，直连 HF 502）。\n\n地址链口径与 asr/tts 完全一致：按设备国家码取 base_url_by_region，再用 base_url，其余地区值，最后 fallback_base_urls；任一地址失败（连不上 / 429 / 5xx / 体积不符 / sha256 不符）自动切下一个。地址必须以 https:// 开头（iOS ATS 拒明文 http），App 会自动去掉尾部斜杠。\n\n清单（manifest.json / manifest_<head>.json）7 份都随包内置，远端有则优先——所以清单没上传也不会让页面空白，只是清单更新要发版。",
+    "base_url": "https://huggingface.co/HardyCamila/hardy_sherpa/resolve/main/lang-dicts",
+    "_note_base_url": "主基础目录 = **非中国大陆地区的首选**（也是中国大陆的第二选择）。改托管商就改这一行：填到「放 56 个 db 和 7 份 manifest 的那一层目录」，不要带文件名、不要带尾斜杠（带了也会自动去掉）。当前值指向 HuggingFace 仓库的 lang-dicts 目录。",
+    "base_url_by_region": {
+      "cn": "https://hf-mirror.com/HardyCamila/hardy_sherpa/resolve/main/lang-dicts"
+    },
+    "_note_base_url_by_region": "按设备国家码覆盖基础目录，键用小写国家码。`cn` = 中国大陆首选 hf-mirror 镜像（国内直连 huggingface.co 会 502/超时；hf-mirror 是官方文档推荐的镜像，路径与 HF 一致，只换域名）。地区取自 `Platform.localeName` 的国家码，与 ASR/TTS 用同一个 `AsrModelManager.deviceRegion()`，不另写一份判断。将来要加别的地区（如 ru 用别家 CDN），在这里加一行即可。",
+    "fallback_base_urls": [],
+    "_note_fallback_base_urls": "最后的兜底目录（数组，按顺序试）。**当前留空是正常的**：base_url 与 base_url_by_region.cn 已经互为主备（中国设备：镜像我 → HF 原址；境外设备：HF 原址 我 → 镜像），再填就是重复。只有「要接第三个源」（如自建对象存储 / 另一家 CDN）时才往里加，同样必须 https:// 开头。",
+    "manifest_cache_minutes": 1440,
+    "_note_manifest_cache_minutes": "清单的磁盘缓存保鲜期（分钟，1440 = 24 小时）。到期后 App 会先试着联网刷新清单，拉不到就继续用盘里那份、再退回随包内置——所以这个值只影响「多久查一次新版清单」，填大不影响可用性，只影响清单变更的生效速度。"
   },
   "asr": {
     "_comment": "端侧语音识别（ASR）模型注册表。App 安装后**不带**任何模型（内置 asset 仅测试期保留），用户点转录时若当前模型未下载 → 提示去「模型」页下载；也可从模型页主动下载多个模型并指定当前使用哪一个，选择结果持久化，重启不变。",
