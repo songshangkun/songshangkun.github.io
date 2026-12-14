@@ -10,29 +10,13 @@
         "en": "Guest Plates",
         "zh": "客座图集",
         "fr": "Invités",
-        "ja": "ゲスト"
+        "ja": "ゲスト",
+        "de": "Gastmotive",
+        "es": "Láminas invitadas",
+        "ko": "게스트 작품",
+        "it": "Opere ospiti"
       },
       "accent": "#7FA9CF"
-    },
-    {
-      "id": "pets",
-      "title": {
-        "en": "Pets",
-        "zh": "萌宠动物",
-        "fr": "Animaux domestiques",
-        "ja": "ペット"
-      },
-      "accent": "#E8A87C"
-    },
-    {
-      "id": "wild-animals",
-      "title": {
-        "en": "Wild Animals",
-        "zh": "野生动物",
-        "fr": "Animaux sauvages",
-        "ja": "野生動物"
-      },
-      "accent": "#7FA36B"
     },
     {
       "id": "cartoon",
@@ -40,7 +24,11 @@
         "en": "Original Cartoons",
         "zh": "原创卡通",
         "fr": "Dessins animés originaux",
-        "ja": "オリジナルアニメ"
+        "ja": "オリジナルアニメ",
+        "de": "Original-Cartoons",
+        "es": "Dibujos originales",
+        "ko": "오리지널 카툰",
+        "it": "Cartoni originali"
       },
       "accent": "#F2B84B"
     },
@@ -50,7 +38,11 @@
         "en": "Cute Faces",
         "zh": "可爱人物",
         "fr": "Visages mignons",
-        "ja": "かわいい人物"
+        "ja": "かわいい人物",
+        "de": "Niedliche Gesichter",
+        "es": "Caritas bonitas",
+        "ko": "귀여운 얼굴",
+        "it": "Volti carini"
       },
       "accent": "#E79AB2"
     }
@@ -201,7 +193,7 @@
     },
     {
       "id": "pets_corgi",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Curious Corgi",
         "zh": "好奇柯基",
@@ -214,7 +206,7 @@
     },
     {
       "id": "pets_shiba",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Autumn Shiba",
         "zh": "秋日柴犬",
@@ -227,7 +219,7 @@
     },
     {
       "id": "pets_british_shorthair",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Sleeping British Shorthair",
         "zh": "熟睡英短",
@@ -240,7 +232,7 @@
     },
     {
       "id": "pets_golden_puppy",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Golden Puppy",
         "zh": "金毛幼犬",
@@ -253,7 +245,7 @@
     },
     {
       "id": "pets_hamster",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Snacking Hamster",
         "zh": "捧着瓜子的仓鼠",
@@ -266,7 +258,7 @@
     },
     {
       "id": "pets_dutch_rabbit",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Dutch Rabbit in a Basket",
         "zh": "篮中荷兰兔",
@@ -279,7 +271,7 @@
     },
     {
       "id": "pets_black_cat",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Black Cat by the Window",
         "zh": "窗边黑猫",
@@ -292,7 +284,7 @@
     },
     {
       "id": "pets_samoyed",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Samoyed in the Snow",
         "zh": "雪地萨摩耶",
@@ -305,7 +297,7 @@
     },
     {
       "id": "pets_budgie",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Budgie on a Branch",
         "zh": "枝头虎皮鹦鹉",
@@ -318,7 +310,7 @@
     },
     {
       "id": "pets_border_collie_beach",
-      "category": "pets",
+      "category": "animals",
       "title": {
         "en": "Collies at Sunset",
         "zh": "落日海边边牧",
@@ -331,7 +323,7 @@
     },
     {
       "id": "wild_bengal_tiger",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Bengal Tiger in Water",
         "zh": "涉水孟加拉虎",
@@ -344,7 +336,7 @@
     },
     {
       "id": "wild_elephant",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Elephants at Golden Hour",
         "zh": "金色草原象群",
@@ -357,7 +349,7 @@
     },
     {
       "id": "wild_giraffe",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Giraffe at Dusk",
         "zh": "暮色长颈鹿",
@@ -370,7 +362,7 @@
     },
     {
       "id": "wild_polar_bear",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Polar Bear on Ice",
         "zh": "浮冰北极熊",
@@ -383,7 +375,7 @@
     },
     {
       "id": "wild_emperor_penguin",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Emperor Penguins",
         "zh": "帝企鹅相伴",
@@ -396,7 +388,7 @@
     },
     {
       "id": "wild_zebra",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Two Zebras",
         "zh": "相依斑马",
@@ -409,7 +401,7 @@
     },
     {
       "id": "wild_koala",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Koala on Eucalyptus",
         "zh": "桉树考拉",
@@ -422,7 +414,7 @@
     },
     {
       "id": "wild_flamingo",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Flamingo Flock",
         "zh": "湖畔火烈鸟",
@@ -435,7 +427,7 @@
     },
     {
       "id": "wild_grey_wolf",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Grey Wolf in Snow",
         "zh": "雪林灰狼",
@@ -448,7 +440,7 @@
     },
     {
       "id": "wild_red_panda",
-      "category": "wild-animals",
+      "category": "animals",
       "title": {
         "en": "Resting Red Panda",
         "zh": "枝上小熊猫",
