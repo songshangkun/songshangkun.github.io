@@ -45,6 +45,20 @@
         "it": "Volti carini"
       },
       "accent": "#E79AB2"
+    },
+    {
+      "id": "landmarks",
+      "title": {
+        "en": "Famous Landmarks",
+        "zh": "著名地标",
+        "fr": "Monuments célèbres",
+        "ja": "有名なランドマーク",
+        "de": "Berühmte Wahrzeichen",
+        "es": "Monumentos famosos",
+        "ko": "유명 랜드마크",
+        "it": "Monumenti famosi"
+      },
+      "accent": "#B58A5A"
     }
   ],
   "images": [
@@ -709,6 +723,266 @@
       },
       "url": "https://songshangkun.github.io/puzzle/images/people_mother_baby.jpg",
       "md5": "8124d5b710b15c1528c8735d02e6aff4",
+      "pro": false
+    },
+    {
+      "id": "landmarks_forbidden_city",
+      "category": "landmarks",
+      "title": {
+        "en": "Forbidden City Beijing",
+        "zh": "北京故宫",
+        "fr": "Cité interdite de Pékin",
+        "ja": "北京の紫禁城"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_forbidden_city.jpg",
+      "md5": "0866d7df8f1c038b86ae3376030d2281",
+      "pro": false
+    },
+    {
+      "id": "landmarks_temple_heaven",
+      "category": "landmarks",
+      "title": {
+        "en": "Temple of Heaven",
+        "zh": "天坛",
+        "fr": "Temple du Ciel",
+        "ja": "天壇"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_temple_heaven.jpg",
+      "md5": "16d153ecd2e7957c35e64cff07d7be73",
+      "pro": false
+    },
+    {
+      "id": "landmarks_great_wall",
+      "category": "landmarks",
+      "title": {
+        "en": "Great Wall",
+        "zh": "长城",
+        "fr": "Grande Muraille",
+        "ja": "万里の長城"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_great_wall.jpg",
+      "md5": "02b398922570acb7c4d418869099e626",
+      "pro": false
+    },
+    {
+      "id": "landmarks_eiffel_tower",
+      "category": "landmarks",
+      "title": {
+        "en": "Eiffel Tower",
+        "zh": "埃菲尔铁塔",
+        "fr": "Tour Eiffel",
+        "ja": "エッフェル塔"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_eiffel_tower.jpg",
+      "md5": "9afcf3e8abf8246d37cc05908a0aaa31",
+      "pro": false
+    },
+    {
+      "id": "landmarks_louvre",
+      "category": "landmarks",
+      "title": {
+        "en": "Louvre Museum",
+        "zh": "卢浮宫",
+        "fr": "Louvre",
+        "ja": "ルーヴル美術館"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_louvre.jpg",
+      "md5": "c4dbf6b6669fca9c059283145d0699bb",
+      "pro": false
+    },
+    {
+      "id": "landmarks_pantheon",
+      "category": "landmarks",
+      "title": {
+        "en": "Panthéon",
+        "zh": "先贤祠",
+        "fr": "Panthéon",
+        "ja": "パンテオン"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_pantheon.jpg",
+      "md5": "c8fe5dc27521cfc09ca6b5ea0322779b",
+      "pro": false
+    },
+    {
+      "id": "landmarks_arc_triomphe",
+      "category": "landmarks",
+      "title": {
+        "en": "Arc de Triomphe",
+        "zh": "凯旋门",
+        "fr": "Arc de triomphe",
+        "ja": "凱旋門"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_arc_triomphe.jpg",
+      "md5": "d9476a1dd0f14637f6effaac6586b596",
+      "pro": false
+    },
+    {
+      "id": "landmarks_kiyomizu_dera",
+      "category": "landmarks",
+      "title": {
+        "en": "Kiyomizu-dera",
+        "zh": "清水寺",
+        "fr": "Kiyomizu-dera",
+        "ja": "清水寺"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_kiyomizu_dera.jpg",
+      "md5": "dfd5a3549253055a76c3139564d24875",
+      "pro": false
+    },
+    {
+      "id": "landmarks_himeji_castle",
+      "category": "landmarks",
+      "title": {
+        "en": "Himeji Castle",
+        "zh": "姬路城",
+        "fr": "Château de Himeji",
+        "ja": "姫路城"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_himeji_castle.jpg",
+      "md5": "afee9a5497a2abe5b7dc883ef4e18886",
+      "pro": false
+    },
+    {
+      "id": "landmarks_itsukushima",
+      "category": "landmarks",
+      "title": {
+        "en": "Itsukushima Torii",
+        "zh": "严岛神社鸟居",
+        "fr": "Torii d'Itsukushima",
+        "ja": "厳島神社の鳥居"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_itsukushima.jpg",
+      "md5": "6a429a8aac7aa11e4269b5378ae73987",
+      "pro": false
+    },
+    {
+      "id": "landmarks_colosseum",
+      "category": "landmarks",
+      "title": {
+        "en": "Colosseum",
+        "zh": "罗马斗兽场",
+        "fr": "Colisée",
+        "ja": "コロッセオ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_colosseum.jpg",
+      "md5": "e76a6f753a0234944a49c92adce4c8f8",
+      "pro": false
+    },
+    {
+      "id": "landmarks_duomo_milan",
+      "category": "landmarks",
+      "title": {
+        "en": "Duomo di Milano",
+        "zh": "米兰大教堂",
+        "fr": "Duomo de Milan",
+        "ja": "ミラノ大聖堂"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_duomo_milan.jpg",
+      "md5": "e27b7101cfd89709488f85d96b771594",
+      "pro": false
+    },
+    {
+      "id": "landmarks_pisa_tower",
+      "category": "landmarks",
+      "title": {
+        "en": "Leaning Tower of Pisa",
+        "zh": "比萨斜塔",
+        "fr": "Tour de Pise",
+        "ja": "ピサの斜塔"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_pisa_tower.jpg",
+      "md5": "33c4c78da581b63a8e4e7c7e85e47907",
+      "pro": false
+    },
+    {
+      "id": "landmarks_brandenburg_gate",
+      "category": "landmarks",
+      "title": {
+        "en": "Brandenburg Gate",
+        "zh": "勃兰登堡门",
+        "fr": "Porte de Brandebourg",
+        "ja": "ブランデンブルク門"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_brandenburg_gate.jpg",
+      "md5": "4c007797defe6c202d4b1342ee189dc6",
+      "pro": false
+    },
+    {
+      "id": "landmarks_cologne_cathedral",
+      "category": "landmarks",
+      "title": {
+        "en": "Cologne Cathedral",
+        "zh": "科隆大教堂",
+        "fr": "Cathédrale de Cologne",
+        "ja": "ケルン大聖堂"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_cologne_cathedral.jpg",
+      "md5": "31e27acc3bdc53aa41d574f793e66897",
+      "pro": false
+    },
+    {
+      "id": "landmarks_sydney_opera",
+      "category": "landmarks",
+      "title": {
+        "en": "Sydney Opera House",
+        "zh": "悉尼歌剧院",
+        "fr": "Opéra de Sydney",
+        "ja": "シドニー・オペラハウス"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_sydney_opera.jpg",
+      "md5": "ea30df49397240dddd6dac3369385374",
+      "pro": false
+    },
+    {
+      "id": "landmarks_sagrada_familia",
+      "category": "landmarks",
+      "title": {
+        "en": "Sagrada Família",
+        "zh": "圣家族大教堂",
+        "fr": "Sagrada Família",
+        "ja": "サグラダ・ファミリア"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_sagrada_familia.jpg",
+      "md5": "88d398b83addb6829b26abe1c6771457",
+      "pro": false
+    },
+    {
+      "id": "landmarks_taj_mahal",
+      "category": "landmarks",
+      "title": {
+        "en": "Taj Mahal",
+        "zh": "泰姬陵",
+        "fr": "Taj Mahal",
+        "ja": "タージ・マハル"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_taj_mahal.jpg",
+      "md5": "9eafecd308e115e9c5c777b343004b3b",
+      "pro": false
+    },
+    {
+      "id": "landmarks_pyramids",
+      "category": "landmarks",
+      "title": {
+        "en": "Giza Pyramids",
+        "zh": "吉萨金字塔",
+        "fr": "Pyramides de Gizeh",
+        "ja": "ギザのピラミッド"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_pyramids.jpg",
+      "md5": "3dc7f369604a803f69dc4173fa22c921",
+      "pro": false
+    },
+    {
+      "id": "landmarks_statue_liberty",
+      "category": "landmarks",
+      "title": {
+        "en": "Statue of Liberty",
+        "zh": "自由女神像",
+        "fr": "Statue de la Liberté",
+        "ja": "自由の女神像"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/landmarks_statue_liberty.jpg",
+      "md5": "f2082f70421e0035f1fd94b5a8e89908",
       "pro": false
     }
   ]
