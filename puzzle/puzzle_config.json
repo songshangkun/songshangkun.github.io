@@ -13,6 +13,46 @@
         "ja": "ゲスト"
       },
       "accent": "#7FA9CF"
+    },
+    {
+      "id": "pets",
+      "title": {
+        "en": "Pets",
+        "zh": "萌宠动物",
+        "fr": "Animaux domestiques",
+        "ja": "ペット"
+      },
+      "accent": "#E8A87C"
+    },
+    {
+      "id": "wild-animals",
+      "title": {
+        "en": "Wild Animals",
+        "zh": "野生动物",
+        "fr": "Animaux sauvages",
+        "ja": "野生動物"
+      },
+      "accent": "#7FA36B"
+    },
+    {
+      "id": "cartoon",
+      "title": {
+        "en": "Original Cartoons",
+        "zh": "原创卡通",
+        "fr": "Dessins animés originaux",
+        "ja": "オリジナルアニメ"
+      },
+      "accent": "#F2B84B"
+    },
+    {
+      "id": "cute-people",
+      "title": {
+        "en": "Cute Faces",
+        "zh": "可爱人物",
+        "fr": "Visages mignons",
+        "ja": "かわいい人物"
+      },
+      "accent": "#E79AB2"
     }
   ],
   "images": [
@@ -27,6 +67,656 @@
       },
       "url": "https://songshangkun.github.io/puzzle/images/guest_snow_owl.jpg",
       "md5": "3a6bc76678983c7091c8d0ecef870a9b",
+      "pro": false
+    },
+    {
+      "id": "guest_snow_leopard",
+      "category": "guest",
+      "title": {
+        "en": "Snow Leopard",
+        "zh": "雪山雪豹",
+        "fr": "Panthère des neiges",
+        "ja": "ユキヒョウ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_snow_leopard.jpg",
+      "md5": "63370903d79fdb3bc94fc76270b404bf",
+      "pro": false
+    },
+    {
+      "id": "guest_red_fox",
+      "category": "guest",
+      "title": {
+        "en": "Red Fox in Autumn",
+        "zh": "秋林赤狐",
+        "fr": "Renard roux d'automne",
+        "ja": "秋のアカギツネ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_red_fox.jpg",
+      "md5": "fe41e8b5e92977ed69f1a32f19e77bc0",
+      "pro": false
+    },
+    {
+      "id": "guest_panda",
+      "category": "guest",
+      "title": {
+        "en": "Bamboo Panda",
+        "zh": "竹林大熊猫",
+        "fr": "Panda dans les bambous",
+        "ja": "笹林のパンダ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_panda.jpg",
+      "md5": "36b27f95223553b69d48819bd40a1a30",
+      "pro": false
+    },
+    {
+      "id": "guest_white_rabbit",
+      "category": "guest",
+      "title": {
+        "en": "White Rabbit",
+        "zh": "草甸白兔",
+        "fr": "Lapin blanc",
+        "ja": "草原の白ウサギ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_white_rabbit.jpg",
+      "md5": "5f98a565ed0cbf16cd6ff1f13d40d262",
+      "pro": false
+    },
+    {
+      "id": "guest_owl_moon",
+      "category": "guest",
+      "title": {
+        "en": "Owl under the Moon",
+        "zh": "月下猫头鹰",
+        "fr": "Chouette au clair de lune",
+        "ja": "月夜のフクロウ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_owl_moon.jpg",
+      "md5": "972f74c617b737097f58b844487b1a27",
+      "pro": false
+    },
+    {
+      "id": "guest_dolphin",
+      "category": "guest",
+      "title": {
+        "en": "Leaping Dolphin",
+        "zh": "跃海海豚",
+        "fr": "Dauphin bondissant",
+        "ja": "跳ねるイルカ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_dolphin.jpg",
+      "md5": "3e712e4c8ab49d38ef47f23ebbbee8ee",
+      "pro": false
+    },
+    {
+      "id": "guest_ginger_cat",
+      "category": "guest",
+      "title": {
+        "en": "Sunlit Ginger Cat",
+        "zh": "暖阳橘猫",
+        "fr": "Chat roux au soleil",
+        "ja": "陽だまりの茶トラ猫"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_ginger_cat.jpg",
+      "md5": "f4d797e2fc34fd1781ce48a00ae8061f",
+      "pro": false
+    },
+    {
+      "id": "guest_spotted_deer",
+      "category": "guest",
+      "title": {
+        "en": "Misty Sika Deer",
+        "zh": "薄雾梅花鹿",
+        "fr": "Cerf sika dans la brume",
+        "ja": "霧のシカ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_spotted_deer.jpg",
+      "md5": "288c065ae0048eaf3470420751aecbdd",
+      "pro": false
+    },
+    {
+      "id": "guest_butterfly",
+      "category": "guest",
+      "title": {
+        "en": "Garden Butterfly",
+        "zh": "花园蝴蝶",
+        "fr": "Papillon du jardin",
+        "ja": "庭のチョウ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_butterfly.jpg",
+      "md5": "57eb427f6a54769990862bca14b573b5",
+      "pro": false
+    },
+    {
+      "id": "guest_humpback_whale",
+      "category": "guest",
+      "title": {
+        "en": "Humpback Whale",
+        "zh": "深海座头鲸",
+        "fr": "Baleine à bosse",
+        "ja": "ザトウクジラ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/guest_humpback_whale.jpg",
+      "md5": "ee772148135f1c17fa24b761c33f42cf",
+      "pro": false
+    },
+    {
+      "id": "pets_corgi",
+      "category": "pets",
+      "title": {
+        "en": "Curious Corgi",
+        "zh": "好奇柯基",
+        "fr": "Corgi curieux",
+        "ja": "コーギー"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_corgi.jpg",
+      "md5": "f41e9cc343a0570d9017949fdbe56e27",
+      "pro": false
+    },
+    {
+      "id": "pets_shiba",
+      "category": "pets",
+      "title": {
+        "en": "Autumn Shiba",
+        "zh": "秋日柴犬",
+        "fr": "Shiba en automne",
+        "ja": "秋の柴犬"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_shiba.jpg",
+      "md5": "12003d9e0af089b41e5f027562b51652",
+      "pro": false
+    },
+    {
+      "id": "pets_british_shorthair",
+      "category": "pets",
+      "title": {
+        "en": "Sleeping British Shorthair",
+        "zh": "熟睡英短",
+        "fr": "British shorthair endormi",
+        "ja": "眠るブリティッシュ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_british_shorthair.jpg",
+      "md5": "9cbeb54d208d32c81f16ea25b2318633",
+      "pro": false
+    },
+    {
+      "id": "pets_golden_puppy",
+      "category": "pets",
+      "title": {
+        "en": "Golden Puppy",
+        "zh": "金毛幼犬",
+        "fr": "Chiot golden",
+        "ja": "ゴールデンの子犬"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_golden_puppy.jpg",
+      "md5": "130440635c4c881e5c76451507ee347e",
+      "pro": false
+    },
+    {
+      "id": "pets_hamster",
+      "category": "pets",
+      "title": {
+        "en": "Snacking Hamster",
+        "zh": "捧着瓜子的仓鼠",
+        "fr": "Hamster gourmand",
+        "ja": "おやつタイムのハムスター"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_hamster.jpg",
+      "md5": "3ba5db2b288a563a2ec7ad8c46953644",
+      "pro": false
+    },
+    {
+      "id": "pets_dutch_rabbit",
+      "category": "pets",
+      "title": {
+        "en": "Dutch Rabbit in a Basket",
+        "zh": "篮中荷兰兔",
+        "fr": "Lapin hollandais au panier",
+        "ja": "かごのダッチラビット"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_dutch_rabbit.jpg",
+      "md5": "e851573adbf0b06f240877ada73d33f2",
+      "pro": false
+    },
+    {
+      "id": "pets_black_cat",
+      "category": "pets",
+      "title": {
+        "en": "Black Cat by the Window",
+        "zh": "窗边黑猫",
+        "fr": "Chat noir à la fenêtre",
+        "ja": "窓辺の黒猫"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_black_cat.jpg",
+      "md5": "4edab015985f4d601b66f7e0e17bd21c",
+      "pro": false
+    },
+    {
+      "id": "pets_samoyed",
+      "category": "pets",
+      "title": {
+        "en": "Samoyed in the Snow",
+        "zh": "雪地萨摩耶",
+        "fr": "Samoyède dans la neige",
+        "ja": "雪原のサモエド"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_samoyed.jpg",
+      "md5": "470b24b107598ba97c4daa3d6ade8b33",
+      "pro": false
+    },
+    {
+      "id": "pets_budgie",
+      "category": "pets",
+      "title": {
+        "en": "Budgie on a Branch",
+        "zh": "枝头虎皮鹦鹉",
+        "fr": "Perruche ondulée",
+        "ja": "セキセイインコ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_budgie.jpg",
+      "md5": "9ff67c10b796e8e72d6adabb37746981",
+      "pro": false
+    },
+    {
+      "id": "pets_border_collie_beach",
+      "category": "pets",
+      "title": {
+        "en": "Collies at Sunset",
+        "zh": "落日海边边牧",
+        "fr": "Borders au coucher du soleil",
+        "ja": "夕暮れのボーダーコリー"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/pets_border_collie_beach.jpg",
+      "md5": "67319294f5a7b6e730a9dbcb7dfeca7d",
+      "pro": false
+    },
+    {
+      "id": "wild_bengal_tiger",
+      "category": "wild-animals",
+      "title": {
+        "en": "Bengal Tiger in Water",
+        "zh": "涉水孟加拉虎",
+        "fr": "Tigre du Bengale dans l'eau",
+        "ja": "水辺のベンガルトラ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_bengal_tiger.jpg",
+      "md5": "e90065537037fcd444a5c187f7008b26",
+      "pro": false
+    },
+    {
+      "id": "wild_elephant",
+      "category": "wild-animals",
+      "title": {
+        "en": "Elephants at Golden Hour",
+        "zh": "金色草原象群",
+        "fr": "Éléphants à l'heure dorée",
+        "ja": "黄金の草原の象"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_elephant.jpg",
+      "md5": "96207a88bb2ff774d8f3f43cc20e3e8f",
+      "pro": false
+    },
+    {
+      "id": "wild_giraffe",
+      "category": "wild-animals",
+      "title": {
+        "en": "Giraffe at Dusk",
+        "zh": "暮色长颈鹿",
+        "fr": "Girafe au crépuscule",
+        "ja": "夕暮れのキリン"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_giraffe.jpg",
+      "md5": "fddcc5b41be6be15e4262ad0db385af8",
+      "pro": false
+    },
+    {
+      "id": "wild_polar_bear",
+      "category": "wild-animals",
+      "title": {
+        "en": "Polar Bear on Ice",
+        "zh": "浮冰北极熊",
+        "fr": "Ours polaire sur la banquise",
+        "ja": "流氷のホッキョクグマ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_polar_bear.jpg",
+      "md5": "4ccca91eba00137024303d54d54646d8",
+      "pro": false
+    },
+    {
+      "id": "wild_emperor_penguin",
+      "category": "wild-animals",
+      "title": {
+        "en": "Emperor Penguins",
+        "zh": "帝企鹅相伴",
+        "fr": "Manchots empereurs",
+        "ja": "コウテイペンギン"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_emperor_penguin.jpg",
+      "md5": "2d6fe25e60e83d598ee607fe3c26c77f",
+      "pro": false
+    },
+    {
+      "id": "wild_zebra",
+      "category": "wild-animals",
+      "title": {
+        "en": "Two Zebras",
+        "zh": "相依斑马",
+        "fr": "Deux zèbres",
+        "ja": "寄り添うシマウマ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_zebra.jpg",
+      "md5": "926836d14b34acb1ef2bca084863154c",
+      "pro": false
+    },
+    {
+      "id": "wild_koala",
+      "category": "wild-animals",
+      "title": {
+        "en": "Koala on Eucalyptus",
+        "zh": "桉树考拉",
+        "fr": "Koala sur l'eucalyptus",
+        "ja": "ユーカリのコアラ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_koala.jpg",
+      "md5": "b589ef1549efe3574273fb537590a9ad",
+      "pro": false
+    },
+    {
+      "id": "wild_flamingo",
+      "category": "wild-animals",
+      "title": {
+        "en": "Flamingo Flock",
+        "zh": "湖畔火烈鸟",
+        "fr": "Flamants roses",
+        "ja": "フラミンゴの群れ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_flamingo.jpg",
+      "md5": "ec630f306c0524eb87e2e639be68b442",
+      "pro": false
+    },
+    {
+      "id": "wild_grey_wolf",
+      "category": "wild-animals",
+      "title": {
+        "en": "Grey Wolf in Snow",
+        "zh": "雪林灰狼",
+        "fr": "Loup gris dans la neige",
+        "ja": "雪の森のオオカミ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_grey_wolf.jpg",
+      "md5": "92334976f8f6ba9be0c492c76231a522",
+      "pro": false
+    },
+    {
+      "id": "wild_red_panda",
+      "category": "wild-animals",
+      "title": {
+        "en": "Resting Red Panda",
+        "zh": "枝上小熊猫",
+        "fr": "Petit panda au repos",
+        "ja": "くつろぐレッサーパンダ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/wild_red_panda.jpg",
+      "md5": "ee445efec2b8375ee9d683ac784826fe",
+      "pro": false
+    },
+    {
+      "id": "cartoon_fox_chef",
+      "category": "cartoon",
+      "title": {
+        "en": "Fox Chef",
+        "zh": "小狐狸厨师",
+        "fr": "Le renard cuisinier",
+        "ja": "コックのキツネ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_fox_chef.jpg",
+      "md5": "e81758c022093796f5506f5e6a1a0e3c",
+      "pro": false
+    },
+    {
+      "id": "cartoon_red_panda_astro",
+      "category": "cartoon",
+      "title": {
+        "en": "Astro Red Panda",
+        "zh": "宇航小熊猫",
+        "fr": "Petit panda astronaute",
+        "ja": "宇宙飛行士レッサーパンダ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_red_panda_astro.jpg",
+      "md5": "cbde80dc3e5a992fc929841ec6f278a9",
+      "pro": false
+    },
+    {
+      "id": "cartoon_cat_painter",
+      "category": "cartoon",
+      "title": {
+        "en": "Painter Kitten",
+        "zh": "小猫画家",
+        "fr": "Le chat peintre",
+        "ja": "絵描きの子猫"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_cat_painter.jpg",
+      "md5": "c6f48c31dcb6d948972cd3c48b4f0fc9",
+      "pro": false
+    },
+    {
+      "id": "cartoon_rabbit_gardener",
+      "category": "cartoon",
+      "title": {
+        "en": "Gardener Rabbit",
+        "zh": "兔子园丁",
+        "fr": "Le lapin jardinier",
+        "ja": "庭師のウサギ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_rabbit_gardener.jpg",
+      "md5": "f609a5ae849d81338f1eea6dee66977e",
+      "pro": false
+    },
+    {
+      "id": "cartoon_monsters",
+      "category": "cartoon",
+      "title": {
+        "en": "Three Little Monsters",
+        "zh": "三只小怪兽",
+        "fr": "Trois petits monstres",
+        "ja": "3びきのモンスター"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_monsters.jpg",
+      "md5": "e41a8e9e7873ac17d3e5b6cf69e92cb6",
+      "pro": false
+    },
+    {
+      "id": "cartoon_owl_postman",
+      "category": "cartoon",
+      "title": {
+        "en": "Owl Postman",
+        "zh": "猫头鹰邮差",
+        "fr": "Le facteur hibou",
+        "ja": "郵便屋のフクロウ"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_owl_postman.jpg",
+      "md5": "4aab8d303cc5d960820d1d1b119df342",
+      "pro": false
+    },
+    {
+      "id": "cartoon_penguin_skater",
+      "category": "cartoon",
+      "title": {
+        "en": "Skating Penguin",
+        "zh": "滑冰小企鹅",
+        "fr": "Le pingouin patineur",
+        "ja": "スケートするペンギン"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_penguin_skater.jpg",
+      "md5": "b78a582871467ca1d8863afb03341595",
+      "pro": false
+    },
+    {
+      "id": "cartoon_dino_bike",
+      "category": "cartoon",
+      "title": {
+        "en": "Dino on a Bike",
+        "zh": "骑车的恐龙",
+        "fr": "Le dinosaure à vélo",
+        "ja": "自転車に乗る恐竜"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_dino_bike.jpg",
+      "md5": "180b0c73e4110638a0a5047e04b4b806",
+      "pro": false
+    },
+    {
+      "id": "cartoon_robot_balloon",
+      "category": "cartoon",
+      "title": {
+        "en": "Robot with a Balloon",
+        "zh": "机器人与红气球",
+        "fr": "Le robot au ballon",
+        "ja": "風船を持つロボット"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_robot_balloon.jpg",
+      "md5": "a6c4c6e0fa97a5f05b83955b44c85d57",
+      "pro": false
+    },
+    {
+      "id": "cartoon_mouse_band",
+      "category": "cartoon",
+      "title": {
+        "en": "Mouse Band",
+        "zh": "老鼠乐队",
+        "fr": "Le groupe des souris",
+        "ja": "ねずみのバンド"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/cartoon_mouse_band.jpg",
+      "md5": "feafb9214c2f0be9de1bbf68554edfed",
+      "pro": false
+    },
+    {
+      "id": "people_baby_sleeping",
+      "category": "cute-people",
+      "title": {
+        "en": "Sleeping Baby",
+        "zh": "熟睡宝宝",
+        "fr": "Bébé endormi",
+        "ja": "眠る赤ちゃん"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_baby_sleeping.jpg",
+      "md5": "349ec1db3b9dec5898be27317a1ae902",
+      "pro": false
+    },
+    {
+      "id": "people_baby_balloon",
+      "category": "cute-people",
+      "title": {
+        "en": "Baby and Balloon",
+        "zh": "宝宝与红气球",
+        "fr": "Bébé et ballon rouge",
+        "ja": "赤ちゃんと風船"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_baby_balloon.jpg",
+      "md5": "d47714cfa971c3cdbdb77c222dd14102",
+      "pro": false
+    },
+    {
+      "id": "people_baby_flowers",
+      "category": "cute-people",
+      "title": {
+        "en": "Baby in the Daisies",
+        "zh": "雏菊宝宝",
+        "fr": "Bébé dans les marguerites",
+        "ja": "デイジー畑の赤ちゃん"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_baby_flowers.jpg",
+      "md5": "cfd24430f0390532d2ecab641c4f039b",
+      "pro": false
+    },
+    {
+      "id": "people_baby_reading",
+      "category": "cute-people",
+      "title": {
+        "en": "Baby Reading",
+        "zh": "看绘本的宝宝",
+        "fr": "Bébé qui lit",
+        "ja": "絵本を読む赤ちゃん"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_baby_reading.jpg",
+      "md5": "a268b154908df8eabc1b8f281a3fea5d",
+      "pro": false
+    },
+    {
+      "id": "people_baby_bath",
+      "category": "cute-people",
+      "title": {
+        "en": "Bath Time",
+        "zh": "洗澡时光",
+        "fr": "L'heure du bain",
+        "ja": "お風呂の時間"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_baby_bath.jpg",
+      "md5": "69a9d9cc9b3d95a3f59cf249bb16ea73",
+      "pro": false
+    },
+    {
+      "id": "people_girl_spring",
+      "category": "cute-people",
+      "title": {
+        "en": "Spring Blossom Girl",
+        "zh": "花下少女",
+        "fr": "Jeune fille au printemps",
+        "ja": "春の花の下で"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_girl_spring.jpg",
+      "md5": "df1b36c89ba1a6ebd526e399e04c6d64",
+      "pro": false
+    },
+    {
+      "id": "people_girl_window",
+      "category": "cute-people",
+      "title": {
+        "en": "Window Light",
+        "zh": "窗边暖阳",
+        "fr": "Lumière de la fenêtre",
+        "ja": "窓辺の光"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_girl_window.jpg",
+      "md5": "a93723a2e1468251a5d9132cc3fdf64e",
+      "pro": false
+    },
+    {
+      "id": "people_girl_winter",
+      "category": "cute-people",
+      "title": {
+        "en": "Winter Smile",
+        "zh": "冬日微笑",
+        "fr": "Sourire d'hiver",
+        "ja": "冬の微笑み"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_girl_winter.jpg",
+      "md5": "da08e747f74b54ac83d967c088cdeb34",
+      "pro": false
+    },
+    {
+      "id": "people_girl_bicycle",
+      "category": "cute-people",
+      "title": {
+        "en": "Wheat Field Ride",
+        "zh": "麦田骑行",
+        "fr": "À vélo dans les blés",
+        "ja": "麦畑のサイクリング"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_girl_bicycle.jpg",
+      "md5": "7cf835a3015cb246e1ae1d957d422084",
+      "pro": false
+    },
+    {
+      "id": "people_mother_baby",
+      "category": "cute-people",
+      "title": {
+        "en": "Mother and Baby",
+        "zh": "亲子时光",
+        "fr": "Maman et bébé",
+        "ja": "親子の時間"
+      },
+      "url": "https://songshangkun.github.io/puzzle/images/people_mother_baby.jpg",
+      "md5": "8124d5b710b15c1528c8735d02e6aff4",
       "pro": false
     }
   ]
