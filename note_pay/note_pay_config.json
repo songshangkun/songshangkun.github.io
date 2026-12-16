@@ -48,7 +48,7 @@
       "mode": "url",
       "base_url": "https://api-inference.modelscope.cn/v1",
       "api_key": "np1:A+u4kBnIjf0M5crvmUvjI/LWPSa9VwvARTUsY7rjcxYwR/rYnlu7cj6n0hMATuPne3D1kcisIj6ocKNnp8K+jQ==",
-      "model_name": "Qwen/Qwen3.5-27B",
+      "model_name": "Qwen/Qwen4-35B-A3B",
       "support_image": true,
       "prompt_format": "chatml",
       "default_params": {
