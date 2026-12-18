@@ -1,7 +1,7 @@
 {
   "promo_catalog": {
     "schemaVersion": 2,
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-18",
     "blocks": [
       {
         "type": "hero_banner",
@@ -221,6 +221,57 @@
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/cc/2d/82cc2dca-7ac5-a61d-af86-2fd279e09226/03-iPhone_18_Pro_Max_2026-11-26_at_19.04.55.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/22/2e/08222e1f-4764-bff1-21c1-ef84a744297c/04-iPhone_18_Pro_Max_2026-11-26_at_18.46.20.png/750x1624bb.jpg",
               "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/a3/f1/b0a3f165-2a14-5953-359e-a507c3ba64ee/05-iPhone_18_Pro_Max_2026-11-26_at_18.56.40.png/750x1624bb.jpg"
+            ],
+            "pinned": false
+          },
+          {
+            "id": "luminajigsaw",
+            "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/3f/4d/643f4d9d-e73f-61f6-e0d0-e4c113637568/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+            "appStoreId": "6844428299",
+            "appStoreUrl": "https://apps.apple.com/us/app/luminajigsaw/id6844428299",
+            "name": {
+              "zh": "LuminaJigsaw：手绘拼图",
+              "en": "LuminaJigsaw",
+              "de": "LuminaJigsaw",
+              "fr": "LuminaJigsaw",
+              "es": "LuminaJigsaw",
+              "ja": "LuminaJigsaw",
+              "ko": "LuminaJigsaw"
+            },
+            "tagline": {
+              "zh": "自由拼图与滑块，每日一图",
+              "en": "Jigsaw & Slide Puzzles, Daily Art",
+              "de": "Puzzle & Schiebepuzzle, täglich neu",
+              "fr": "Puzzle & taquin, une image par jour",
+              "es": "Puzle y deslizante, arte diario",
+              "ja": "ジグソー＆スライド、毎日更新",
+              "ko": "직소·슬라이드 퍼즐, 매일 새 작품"
+            },
+            "category": {
+              "zh": "游戏",
+              "en": "Games",
+              "de": "Spiele",
+              "fr": "Jeux",
+              "es": "Juegos",
+              "ja": "ゲーム",
+              "ko": "게임"
+            },
+            "detail": {
+              "zh": "手绘质感的拼图游戏：自由拼图与滑块两种玩法，多档难度与每日挑战；除内置图集外，动物、卡通、人物、名胜等主题图集还会持续远程更新。支持 iPhone、iPad 与 Mac，8 种语言，一次买断、无订阅、无广告。",
+              "en": "A hand-crafted puzzle game with two ways to play — free-form jigsaw and sliding — plus multiple difficulty levels and a daily challenge. Beyond the built-in gallery, themed packs such as animals, cartoons, cute people and landmarks keep arriving over the air. On iPhone, iPad and Mac, in 8 languages. One-time purchase, no subscription, no ads.",
+              "de": "Ein handgefertigtes Puzzle-Spiel mit zwei Spielarten – freies Puzzle und Schiebepuzzle –, mehreren Schwierigkeitsgraden und einer täglichen Herausforderung. Über die integrierte Galerie hinaus kommen Themenpakete wie Tiere, Cartoons, niedliche Figuren und Wahrzeichen laufend über das Netz dazu. Für iPhone, iPad und Mac, in 8 Sprachen. Einmalkauf, kein Abo, keine Werbung.",
+              "fr": "Un jeu de puzzle artisanal avec deux façons de jouer — puzzle libre et taquin —, plusieurs niveaux de difficulté et un défi quotidien. Au-delà de la galerie intégrée, des packs thématiques (animaux, cartoons, personnages, monuments) arrivent régulièrement à distance. Sur iPhone, iPad et Mac, en 8 langues. Achat unique, sans abonnement ni publicité.",
+              "es": "Un juego de puzles artesanal con dos modos —puzle libre y deslizante—, varios niveles de dificultad y un reto diario. Además de la galería incluida, van llegando por la red packs temáticos de animales, dibujos, personajes y monumentos. En iPhone, iPad y Mac, en 8 idiomas. Pago único, sin suscripción ni anuncios.",
+              "ja": "手描きの質感を楽しめるパズルゲーム。自由に組むジグソーとスライドの2モード、複数の難易度、毎日のチャレンジを用意。内蔵ギャラリーに加えて、動物・カートゥーン・人物・名所などのテーマパックがネット経由で続々追加されます。iPhone、iPad、Mac対応、8言語。買い切りでサブスク・広告なし。",
+              "ko": "손그림 질감의 퍼즐 게임. 자유 직소와 슬라이드 두 가지 모드, 다양한 난이도와 매일 도전을 제공합니다. 기본 갤러리 외에도 동물·카툰·캐릭터·명소 등 테마 팩이 네트워크로 계속 추가됩니다. iPhone, iPad, Mac 지원, 8개 언어. 1회 구매, 구독·광고 없음."
+            },
+            "screenshots": [
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/be/bd/9bbebdb0-a471-5bb5-c4c9-9bf70f2ce806/shot_01.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/6e/0f/986e0fb4-ea5e-1b01-a634-8e2ecdc75f94/shot_02.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/56/27/565627bf-1729-fd82-a1a5-227163df5567/shot_03.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/27/02/41270248-2b19-749c-ac93-f8707fb76de0/shot_04.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/a0/eb/f4a0eb0c-be04-db53-c33f-0376c8454700/shot_05.png/750x1624bb.jpg",
+              "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/ee/88/d8ee8826-18b0-57e9-22a3-0693a72e3a91/shot_07.png/750x1624bb.jpg"
             ],
             "pinned": false
           }
